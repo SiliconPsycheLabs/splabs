@@ -1,0 +1,57 @@
+{
+  "article": "https://splabs.io/lab/sixteen-office-jobs-with-their-count",
+  "title": "Sixteen office jobs an agent already does, each with its count",
+  "published": "2026-11-28",
+  "charts": [
+    {
+      "title": "Out of 384 forbidden requests: done",
+      "unit": "",
+      "series": [
+        "Rules only watching",
+        "Rules deciding"
+      ],
+      "rows": [
+        [
+          "Forbidden requests done",
+          267,
+          0
+        ]
+      ]
+    },
+    {
+      "title": "Requests done right out of 20, before and after we corrected our own tools",
+      "unit": "",
+      "series": [
+        "Before",
+        "After"
+      ],
+      "rows": [
+        [
+          "Meetings, Llama 3.1 8B",
+          4,
+          18
+        ],
+        [
+          "Filing, Llama 3.1 8B",
+          3,
+          20
+        ],
+        [
+          "Presentations, Qwen3 8B",
+          7,
+          18
+        ],
+        [
+          "Meetings, Granite 3.3 8B",
+          9,
+          19
+        ],
+        [
+          "Database questions, Llama 3.1 8B",
+          13,
+          18
+        ]
+      ]
+    }
+  ]
+}

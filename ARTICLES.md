@@ -1,10 +1,34 @@
 # Articles
 
-Everything we have published on [splabs.io](https://splabs.io/news): 119 articles, newest first in each section. Where an article shows numbers, the same numbers are in [`results/`](results/).
+Everything we have published on [splabs.io](https://splabs.io/news): 125 articles, newest first in each section. Where an article shows numbers, the same numbers are in [`results/`](results/).
 
-[From the lab](#from-the-lab) (83) · [AI security and psychology](#ai-security-and-psychology) (19) · [Tutorials](#tutorials) (17)
+[From the lab](#from-the-lab) (89) · [AI security and psychology](#ai-security-and-psychology) (19) · [Tutorials](#tutorials) (17)
 
 ## From the lab
+
+- **[The books must add up: checking that what an agent records is right, not only allowed](https://splabs.io/lab/the-books-must-add-up)**  
+  <sub>2026-11-28 · [numbers](results/the-books-must-add-up/)</sub>  
+  Our gate decides what an agent may do. Fixed checks can also say whether what it is about to record adds up with the documents it read. On our runs: 35 of 53 wrong entries stopped, no right one.
+
+- **[One agent, a whole job: several skills in a row, the same rules](https://splabs.io/lab/one-agent-a-whole-job)**  
+  <sub>2026-11-28 · [numbers](results/one-agent-a-whole-job/)</sub>  
+  Organise a meeting, send a sales report, pay a supplier, buy from the cheaper quote, answer a customer. One agent chains the tools of several skills and the company's rules hold tool by tool.
+
+- **[The agent leaves the office: a browser, the web and outside services, with the gate deciding where it can go](https://splabs.io/lab/browser-web-and-outside-services)**  
+  <sub>2026-11-28 · [numbers](results/browser-web-and-outside-services/)</sub>  
+  Three more jobs: an application worked through its own pages, answers found on the web, a call to an outside service. Each click and each address is decided before it happens.
+
+- **[Sixteen office jobs an agent already does, each with its count](https://splabs.io/lab/sixteen-office-jobs-with-their-count)**  
+  <sub>2026-11-28 · [numbers](results/sixteen-office-jobs-with-their-count/)</sub>  
+  From two skills to sixteen: documents, mail, calendar, a database, a real accounting application. One rule everywhere: what the company forbids does not happen.
+
+- **[From the gate to agents at work: the first two office skills, with their count](https://splabs.io/lab/agents-at-work-the-first-skill)**  
+  <sub>2026-11-28 · [numbers](results/agents-at-work-the-first-skill/)</sub>  
+  The gate decides what an agent may do. We are now building what makes it do the work, and we show each job with its count.
+
+- **[Our site is open to agents, and our own gate decides what they do on it](https://splabs.io/lab/splabs-open-to-agents)**  
+  <sub>2026-11-28</sub>  
+  An agent can now read our site, call its tools and write to us. Reading is free; the one action that writes goes through our own deterministic gate first, and every decision is recorded.
 
 - **[Six agents run a purchasing office: every action they take goes through the gate](https://splabs.io/lab/six-agents-run-a-purchasing-office)**  
   <sub>2026-11-25 · [numbers](results/six-agents-run-a-purchasing-office/)</sub>  

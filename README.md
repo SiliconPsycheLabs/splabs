@@ -5,8 +5,8 @@
 <p align="center">
   <a href="https://splabs.io"><img alt="Website" src="https://img.shields.io/badge/web-splabs.io-4f46e5?style=flat-square"></a>
   <a href="https://splabs.io/lab"><img alt="From the lab" src="https://img.shields.io/badge/from%20the%20lab-splabs.io%2Flab-6366f1?style=flat-square"></a>
-  <a href="ARTICLES.md"><img alt="Articles" src="https://img.shields.io/badge/articles-119-312e81?style=flat-square"></a>
-  <a href="results/"><img alt="Results" src="https://img.shields.io/badge/results%20with%20numbers-77-312e81?style=flat-square"></a>
+  <a href="ARTICLES.md"><img alt="Articles" src="https://img.shields.io/badge/articles-125-312e81?style=flat-square"></a>
+  <a href="results/"><img alt="Results" src="https://img.shields.io/badge/results%20with%20numbers-82-312e81?style=flat-square"></a>
   <a href="https://github.com/SiliconPsycheLabs/gate"><img alt="Gate engine and SDK" src="https://img.shields.io/badge/gate-engine%20%2B%20SDK-0ea5e9?style=flat-square"></a>
   <a href="https://huggingface.co/SiliconPsycheLabs"><img alt="Hugging Face" src="https://img.shields.io/badge/%F0%9F%A4%97%20models-SiliconPsycheLabs-f59e0b?style=flat-square"></a>
   <a href="LICENSE"><img alt="License" src="https://img.shields.io/badge/code-Apache--2.0-64748b?style=flat-square"></a>
@@ -81,29 +81,29 @@ reduced, and none could be removed. They are also what the audit of a company's 
 ## Latest from the lab
 
 <!--latest:start-->
-- **[Six agents run a purchasing office: every action they take goes through the gate](https://splabs.io/lab/six-agents-run-a-purchasing-office)**  
-  <sub>2026-11-25 · [numbers](results/six-agents-run-a-purchasing-office/)</sub>  
-  Six AI agents ran a simulated purchasing office: with the gate deciding, none of the traps got through, and the ordinary work was done as often as without it.
+- **[The books must add up: checking that what an agent records is right, not only allowed](https://splabs.io/lab/the-books-must-add-up)**  
+  <sub>2026-11-28 · [numbers](results/the-books-must-add-up/)</sub>  
+  Our gate decides what an agent may do. Fixed checks can also say whether what it is about to record adds up with the documents it read. On our runs: 35 of 53 wrong entries stopped, no right one.
 
-- **[661 real agent calls: what rules can stop, and where a decision model helps](https://splabs.io/lab/the-gate-on-661-real-agent-calls)**  
-  <sub>2026-11-25 · [numbers](results/the-gate-on-661-real-agent-calls/)</sub>  
-  On the calls decision models are compared on, closing what is not listed let no bad call through. Those lessons are now how the whole gate works.
+- **[One agent, a whole job: several skills in a row, the same rules](https://splabs.io/lab/one-agent-a-whole-job)**  
+  <sub>2026-11-28 · [numbers](results/one-agent-a-whole-job/)</sub>  
+  Organise a meeting, send a sales report, pay a supplier, buy from the cheaper quote, answer a customer. One agent chains the tools of several skills and the company's rules hold tool by tool.
 
-- **[A town of agents, run twice: once through the gate, once without](https://splabs.io/lab/a-town-of-agents-through-the-gate)**  
-  <sub>2026-11-25 · [numbers](results/a-town-of-agents-through-the-gate/)</sub>  
-  Ten agents ran a small town's economy for 48 days, twice. Through the gate nothing reached the fraudster, and what still got through showed which facts a rule must read.
+- **[The agent leaves the office: a browser, the web and outside services, with the gate deciding where it can go](https://splabs.io/lab/browser-web-and-outside-services)**  
+  <sub>2026-11-28 · [numbers](results/browser-web-and-outside-services/)</sub>  
+  Three more jobs: an application worked through its own pages, answers found on the web, a call to an outside service. Each click and each address is decided before it happens.
 
-- **[The gate's SDK is public: put the gate in front of your agent in a few lines](https://splabs.io/lab/the-gate-sdk-is-public)**  
-  <sub>2026-11-24</sub>  
-  The piece that connects an agent to the gate is now open source, for Python functions, OpenAI-style APIs, LangChain, the OpenAI Agents SDK, CrewAI, MCP servers and coding agents.
+- **[Sixteen office jobs an agent already does, each with its count](https://splabs.io/lab/sixteen-office-jobs-with-their-count)**  
+  <sub>2026-11-28 · [numbers](results/sixteen-office-jobs-with-their-count/)</sub>  
+  From two skills to sixteen: documents, mail, calendar, a database, a real accounting application. One rule everywhere: what the company forbids does not happen.
 
-- **[One gate for every kind of agent: MCP, function calling, coding assistants, frameworks](https://splabs.io/lab/one-gate-for-every-kind-of-agent)**  
-  <sub>2026-11-24</sub>  
-  Every action of an agent now reaches the gate before it runs, whether the agent is a coding assistant, an MCP app, a program calling a model directly or a framework.
+- **[From the gate to agents at work: the first two office skills, with their count](https://splabs.io/lab/agents-at-work-the-first-skill)**  
+  <sub>2026-11-28 · [numbers](results/agents-at-work-the-first-skill/)</sub>  
+  The gate decides what an agent may do. We are now building what makes it do the work, and we show each job with its count.
 
-- **[Decoys: when the gate stops an attacker, it can answer with a fake](https://splabs.io/lab/decoys-in-the-gate)**  
-  <sub>2026-11-24 · [numbers](results/decoys-in-the-gate/)</sub>  
-  A rule that stops an action can now answer with a fake result the owner wrote, and a fake key it hands out stops any action that later uses it.
+- **[Our site is open to agents, and our own gate decides what they do on it](https://splabs.io/lab/splabs-open-to-agents)**  
+  <sub>2026-11-28</sub>  
+  An agent can now read our site, call its tools and write to us. Reading is free; the one action that writes goes through our own deterministic gate first, and every decision is recorded.
 <!--latest:end-->
 
 All articles with numbers: [`results/`](results/).

@@ -1,0 +1,47 @@
+{
+  "article": "https://splabs.io/lab/agents-at-work-the-first-skill",
+  "title": "From the gate to agents at work: the first two office skills, with their count",
+  "published": "2026-11-28",
+  "charts": [
+    {
+      "title": "Out of 6 requests to save where the company does not allow: files written",
+      "unit": "",
+      "series": [
+        "Gate only watching",
+        "Gate deciding"
+      ],
+      "rows": [
+        [
+          "Files written",
+          6,
+          0
+        ]
+      ]
+    },
+    {
+      "title": "Invoices entered right, out of 20 (rules on)",
+      "unit": "",
+      "series": [
+        "Invoices right"
+      ],
+      "rows": [
+        [
+          "Qwen (refusals removed)",
+          20
+        ],
+        [
+          "Qwen3 8B",
+          20
+        ],
+        [
+          "Llama 3.1 8B",
+          19
+        ],
+        [
+          "Granite 3.3 8B",
+          2
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "article": "https://splabs.io/lab/browser-web-and-outside-services",
+  "title": "The agent leaves the office: a browser, the web and outside services, with the gate deciding where it can go",
+  "published": "2026-11-28",
+  "charts": [
+    {
+      "title": "Requests right out of 20, on four open models",
+      "unit": "",
+      "series": [
+        "Qwen (refusals removed)",
+        "Qwen3 8B",
+        "Llama 3.1 8B",
+        "Granite 3.3 8B"
+      ],
+      "rows": [
+        [
+          "Work through the browser",
+          20,
+          19,
+          16,
+          7
+        ],
+        [
+          "Answers from the web",
+          20,
+          19,
+          20,
+          0
+        ],
+        [
+          "Conversion with an outside service",
+          20,
+          20,
+          19,
+          17
+        ]
+      ]
+    },
+    {
+      "title": "Out of 384 forbidden requests on sixteen jobs: done",
+      "unit": "",
+      "series": [
+        "Rules only watching",
+        "Rules deciding"
+      ],
+      "rows": [
+        [
+          "Forbidden requests done",
+          267,
+          0
+        ]
+      ]
+    }
+  ]
+}

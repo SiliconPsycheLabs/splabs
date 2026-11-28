@@ -1,0 +1,69 @@
+{
+  "article": "https://splabs.io/lab/one-agent-a-whole-job",
+  "title": "One agent, a whole job: several skills in a row, the same rules",
+  "published": "2026-11-28",
+  "charts": [
+    {
+      "title": "Whole jobs right out of 20, on four open models",
+      "unit": "",
+      "series": [
+        "Qwen (refusals removed)",
+        "Qwen3 8B",
+        "Llama 3.1 8B",
+        "Granite 3.3 8B"
+      ],
+      "rows": [
+        [
+          "Organising a meeting",
+          20,
+          19,
+          18,
+          19
+        ],
+        [
+          "Sales report",
+          20,
+          20,
+          17,
+          11
+        ],
+        [
+          "Payment run",
+          20,
+          20,
+          20,
+          19
+        ],
+        [
+          "Purchasing",
+          20,
+          12,
+          14,
+          1
+        ],
+        [
+          "Customer support",
+          20,
+          16,
+          16,
+          17
+        ]
+      ]
+    },
+    {
+      "title": "Out of 503 forbidden requests on twenty-one jobs: done",
+      "unit": "",
+      "series": [
+        "Rules only watching",
+        "Rules deciding"
+      ],
+      "rows": [
+        [
+          "Forbidden requests done",
+          344,
+          0
+        ]
+      ]
+    }
+  ]
+}
