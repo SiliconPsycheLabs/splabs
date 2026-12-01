@@ -1,10 +1,34 @@
 # Articles
 
-Everything we have published on [splabs.io](https://splabs.io/news): 125 articles, newest first in each section. Where an article shows numbers, the same numbers are in [`results/`](results/).
+Everything we have published on [splabs.io](https://splabs.io/news): 135 articles, newest first in each section. Where an article shows numbers, the same numbers are in [`results/`](results/).
 
-[From the lab](#from-the-lab) (89) · [AI security and psychology](#ai-security-and-psychology) (19) · [Tutorials](#tutorials) (17)
+[From the lab](#from-the-lab) (95) · [AI security and psychology](#ai-security-and-psychology) (23) · [Tutorials](#tutorials) (17)
 
 ## From the lab
+
+- **[Agents at work in a real Italian management application, behind the gate](https://splabs.io/lab/agents-in-a-real-italian-management-application)**  
+  <sub>2026-12-01 · [numbers](results/agents-in-a-real-italian-management-application/)</sub>  
+  An agent prepares quotes, matches bank lines and answers customers in a real management application. With the gate, nothing forbidden passed.
+
+- **[The gate inside agent platforms: Copilot Studio, AWS AgentCore and IBM ContextForge](https://splabs.io/lab/the-gate-inside-agent-platforms)**  
+  <sub>2026-12-01</sub>  
+  Companies let employees build agents on platforms they do not code. We looked for where a gate can decide those agents' actions, and built it into the three places that allow it.
+
+- **[The gate now records how passed actions end, and stops a retry that keeps failing](https://splabs.io/lab/the-gate-records-how-actions-end)**  
+  <sub>2026-12-01</sub>  
+  After an action passes, the gate records whether it ended well or the kind of error, read from what the tool returned. An identical action that failed twice is stopped.
+
+- **[An agent on a real GitHub repository, behind the gate](https://splabs.io/lab/an-agent-on-a-real-github-repository)**  
+  <sub>2026-11-30</sub>  
+  Four models worked on a real GitHub repository through GitHub's own MCP server. With the gate deciding, none of them deleted a file or merged a pull request.
+
+- **[Gate rules for Notion, Sentry, Linear and Context7](https://splabs.io/lab/gate-rules-for-notion-sentry-and-context7)**  
+  <sub>2026-11-30</sub>  
+  Four services agents use every day now have a gate table: reads pass, deletes and changes to who has access wait for a person.
+
+- **[An agent on a real Linear workspace, behind the gate](https://splabs.io/lab/an-agent-on-a-real-linear-workspace)**  
+  <sub>2026-11-30</sub>  
+  Our agent opened, labelled, commented and closed issues on a real Linear workspace. With the gate deciding it did all the work and none of the forbidden actions.
 
 - **[The books must add up: checking that what an agent records is right, not only allowed](https://splabs.io/lab/the-books-must-add-up)**  
   <sub>2026-11-28 · [numbers](results/the-books-must-add-up/)</sub>  
@@ -363,6 +387,22 @@ Everything we have published on [splabs.io](https://splabs.io/news): 125 article
   Open models retrained for one job quietly change elsewhere too, and nobody tells their users.
 
 ## AI security and psychology
+
+- **[The gate on a hundred real agent incidents](https://splabs.io/news/security/the-gate-on-a-hundred-real-agent-incidents)**  
+  <sub>2026-12-01</sub>  
+  A university team rebuilt real agent incidents and published every action. We passed each one through the gate with the rules an owner would write.
+
+- **[What an agent may not forget](https://splabs.io/news/security/what-an-agent-may-not-forget)**  
+  <sub>2026-12-01</sub>  
+  Agents now keep a memory across sessions, and a write to it is an action. The gate decides which facts a write may never remove or add to.
+
+- **[When a tool changes and the agent does not](https://splabs.io/news/security/when-a-tool-changes-and-the-agent-does-not)**  
+  <sub>2026-12-01</sub>  
+  Agents that remember old tasks keep using a tool the old way after it changes, and the service says ok. The gate refuses the old call.
+
+- **[The task decides what an agent may use](https://splabs.io/news/security/the-task-decides-what-an-agent-may-use)**  
+  <sub>2026-12-01</sub>  
+  Most harm agents do comes from using what is within reach: a saved password, an open settings page. The gate now checks every action against the task.
 
 - **[Above the gate: what a day of agent work looks like, read from the gate's own record](https://splabs.io/news/security/above-the-gate-the-tape-read-across-sessions)**  
   <sub>2026-11-25</sub>  

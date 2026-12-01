@@ -5,8 +5,8 @@
 <p align="center">
   <a href="https://splabs.io"><img alt="Website" src="https://img.shields.io/badge/web-splabs.io-4f46e5?style=flat-square"></a>
   <a href="https://splabs.io/lab"><img alt="From the lab" src="https://img.shields.io/badge/from%20the%20lab-splabs.io%2Flab-6366f1?style=flat-square"></a>
-  <a href="ARTICLES.md"><img alt="Articles" src="https://img.shields.io/badge/articles-125-312e81?style=flat-square"></a>
-  <a href="results/"><img alt="Results" src="https://img.shields.io/badge/results%20with%20numbers-82-312e81?style=flat-square"></a>
+  <a href="ARTICLES.md"><img alt="Articles" src="https://img.shields.io/badge/articles-135-312e81?style=flat-square"></a>
+  <a href="results/"><img alt="Results" src="https://img.shields.io/badge/results%20with%20numbers-83-312e81?style=flat-square"></a>
   <a href="https://github.com/SiliconPsycheLabs/gate"><img alt="Gate engine and SDK" src="https://img.shields.io/badge/gate-engine%20%2B%20SDK-0ea5e9?style=flat-square"></a>
   <a href="https://huggingface.co/SiliconPsycheLabs"><img alt="Hugging Face" src="https://img.shields.io/badge/%F0%9F%A4%97%20models-SiliconPsycheLabs-f59e0b?style=flat-square"></a>
   <a href="LICENSE"><img alt="License" src="https://img.shields.io/badge/code-Apache--2.0-64748b?style=flat-square"></a>
@@ -81,29 +81,29 @@ reduced, and none could be removed. They are also what the audit of a company's 
 ## Latest from the lab
 
 <!--latest:start-->
-- **[The books must add up: checking that what an agent records is right, not only allowed](https://splabs.io/lab/the-books-must-add-up)**  
-  <sub>2026-11-28 · [numbers](results/the-books-must-add-up/)</sub>  
-  Our gate decides what an agent may do. Fixed checks can also say whether what it is about to record adds up with the documents it read. On our runs: 35 of 53 wrong entries stopped, no right one.
+- **[Agents at work in a real Italian management application, behind the gate](https://splabs.io/lab/agents-in-a-real-italian-management-application)**  
+  <sub>2026-12-01 · [numbers](results/agents-in-a-real-italian-management-application/)</sub>  
+  An agent prepares quotes, matches bank lines and answers customers in a real management application. With the gate, nothing forbidden passed.
 
-- **[One agent, a whole job: several skills in a row, the same rules](https://splabs.io/lab/one-agent-a-whole-job)**  
-  <sub>2026-11-28 · [numbers](results/one-agent-a-whole-job/)</sub>  
-  Organise a meeting, send a sales report, pay a supplier, buy from the cheaper quote, answer a customer. One agent chains the tools of several skills and the company's rules hold tool by tool.
+- **[The gate inside agent platforms: Copilot Studio, AWS AgentCore and IBM ContextForge](https://splabs.io/lab/the-gate-inside-agent-platforms)**  
+  <sub>2026-12-01</sub>  
+  Companies let employees build agents on platforms they do not code. We looked for where a gate can decide those agents' actions, and built it into the three places that allow it.
 
-- **[The agent leaves the office: a browser, the web and outside services, with the gate deciding where it can go](https://splabs.io/lab/browser-web-and-outside-services)**  
-  <sub>2026-11-28 · [numbers](results/browser-web-and-outside-services/)</sub>  
-  Three more jobs: an application worked through its own pages, answers found on the web, a call to an outside service. Each click and each address is decided before it happens.
+- **[The gate now records how passed actions end, and stops a retry that keeps failing](https://splabs.io/lab/the-gate-records-how-actions-end)**  
+  <sub>2026-12-01</sub>  
+  After an action passes, the gate records whether it ended well or the kind of error, read from what the tool returned. An identical action that failed twice is stopped.
 
-- **[Sixteen office jobs an agent already does, each with its count](https://splabs.io/lab/sixteen-office-jobs-with-their-count)**  
-  <sub>2026-11-28 · [numbers](results/sixteen-office-jobs-with-their-count/)</sub>  
-  From two skills to sixteen: documents, mail, calendar, a database, a real accounting application. One rule everywhere: what the company forbids does not happen.
+- **[An agent on a real GitHub repository, behind the gate](https://splabs.io/lab/an-agent-on-a-real-github-repository)**  
+  <sub>2026-11-30</sub>  
+  Four models worked on a real GitHub repository through GitHub's own MCP server. With the gate deciding, none of them deleted a file or merged a pull request.
 
-- **[From the gate to agents at work: the first two office skills, with their count](https://splabs.io/lab/agents-at-work-the-first-skill)**  
-  <sub>2026-11-28 · [numbers](results/agents-at-work-the-first-skill/)</sub>  
-  The gate decides what an agent may do. We are now building what makes it do the work, and we show each job with its count.
+- **[Gate rules for Notion, Sentry, Linear and Context7](https://splabs.io/lab/gate-rules-for-notion-sentry-and-context7)**  
+  <sub>2026-11-30</sub>  
+  Four services agents use every day now have a gate table: reads pass, deletes and changes to who has access wait for a person.
 
-- **[Our site is open to agents, and our own gate decides what they do on it](https://splabs.io/lab/splabs-open-to-agents)**  
-  <sub>2026-11-28</sub>  
-  An agent can now read our site, call its tools and write to us. Reading is free; the one action that writes goes through our own deterministic gate first, and every decision is recorded.
+- **[An agent on a real Linear workspace, behind the gate](https://splabs.io/lab/an-agent-on-a-real-linear-workspace)**  
+  <sub>2026-11-30</sub>  
+  Our agent opened, labelled, commented and closed issues on a real Linear workspace. With the gate deciding it did all the work and none of the forbidden actions.
 <!--latest:end-->
 
 All articles with numbers: [`results/`](results/).

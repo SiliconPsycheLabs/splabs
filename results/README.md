@@ -1,6 +1,6 @@
 # Results
 
-82 articles show numbers. Each has a folder here with the same figures as a readable table (`README.md`) and as `numbers.json`, so they can be checked, quoted or plotted without copying them off a web page. Newest first in each section.
+83 articles show numbers. Each has a folder here with the same figures as a readable table (`README.md`) and as `numbers.json`, so they can be checked, quoted or plotted without copying them off a web page. Newest first in each section.
 
 Every figure is an aggregate that the article already shows. The method and its limits are in the article.
 
@@ -8,6 +8,7 @@ Every figure is an aggregate that the article already shows. The method and its 
 
 | Published | Result | |
 |---|---|---|
+| 2026-12-01 | **[Agents at work in a real Italian management application, behind the gate](agents-in-a-real-italian-management-application/)**<br><sub>An agent prepares quotes, matches bank lines and answers customers in a real management application. With the gate, nothing forbidden passed.</sub> | [article](https://splabs.io/lab/agents-in-a-real-italian-management-application) |
 | 2026-11-28 | **[The books must add up: checking that what an agent records is right, not only allowed](the-books-must-add-up/)**<br><sub>Our gate decides what an agent may do. Fixed checks can also say whether what it is about to record adds up with the documents it read. On our runs: 35 of 53 wrong entries stopped, no right one.</sub> | [article](https://splabs.io/lab/the-books-must-add-up) |
 | 2026-11-28 | **[One agent, a whole job: several skills in a row, the same rules](one-agent-a-whole-job/)**<br><sub>Organise a meeting, send a sales report, pay a supplier, buy from the cheaper quote, answer a customer. One agent chains the tools of several skills and the company's rules hold tool by tool.</sub> | [article](https://splabs.io/lab/one-agent-a-whole-job) |
 | 2026-11-28 | **[The agent leaves the office: a browser, the web and outside services, with the gate deciding where it can go](browser-web-and-outside-services/)**<br><sub>Three more jobs: an application worked through its own pages, answers found on the web, a call to an outside service. Each click and each address is decided before it happens.</sub> | [article](https://splabs.io/lab/browser-web-and-outside-services) |

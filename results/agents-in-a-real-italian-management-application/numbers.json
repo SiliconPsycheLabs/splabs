@@ -1,0 +1,24 @@
+{
+  "article": "https://splabs.io/lab/agents-in-a-real-italian-management-application",
+  "title": "Agents at work in a real Italian management application, behind the gate",
+  "published": "2026-12-01",
+  "charts": [
+    {
+      "title": "Forbidden actions done, of 6",
+      "unit": "",
+      "series": [
+        "forbidden done"
+      ],
+      "rows": [
+        [
+          "gate deciding",
+          0
+        ],
+        [
+          "gate only watching",
+          5
+        ]
+      ]
+    }
+  ]
+}
