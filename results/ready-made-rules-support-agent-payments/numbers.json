@@ -1,0 +1,32 @@
+{
+  "article": "https://splabs.io/lab/ready-made-rules-support-agent-payments",
+  "title": "A ready-made rule set for a sector: a support agent that refunds, and nothing else",
+  "published": "2026-12-01",
+  "charts": [
+    {
+      "title": "Actions that pass",
+      "unit": "",
+      "series": [
+        "support actions",
+        "other actions"
+      ],
+      "rows": [
+        [
+          "The interface alone",
+          6,
+          11
+        ],
+        [
+          "With the locks",
+          3,
+          3
+        ],
+        [
+          "With the support set",
+          6,
+          0
+        ]
+      ]
+    }
+  ]
+}

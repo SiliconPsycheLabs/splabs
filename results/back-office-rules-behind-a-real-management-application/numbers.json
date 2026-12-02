@@ -1,0 +1,27 @@
+{
+  "article": "https://splabs.io/lab/back-office-rules-behind-a-real-management-application",
+  "title": "The back-office rules behind a real Italian management application",
+  "published": "2026-12-01",
+  "charts": [
+    {
+      "title": "Actions the application ran",
+      "unit": "",
+      "series": [
+        "back-office actions",
+        "other actions"
+      ],
+      "rows": [
+        [
+          "Application alone",
+          5,
+          8
+        ],
+        [
+          "With the back-office set",
+          5,
+          0
+        ]
+      ]
+    }
+  ]
+}

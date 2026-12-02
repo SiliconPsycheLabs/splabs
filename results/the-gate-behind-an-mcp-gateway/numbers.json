@@ -1,0 +1,24 @@
+{
+  "article": "https://splabs.io/lab/the-gate-behind-an-mcp-gateway",
+  "title": "The gate behind an MCP gateway: the gateway routes, the gate decides",
+  "published": "2026-12-01",
+  "charts": [
+    {
+      "title": "Calls meant to stop that the tool server ran (of 8)",
+      "unit": "",
+      "series": [
+        "ran"
+      ],
+      "rows": [
+        [
+          "Gateway alone",
+          4
+        ],
+        [
+          "Gateway with the gate",
+          0
+        ]
+      ]
+    }
+  ]
+}

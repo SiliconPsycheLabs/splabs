@@ -5,8 +5,8 @@
 <p align="center">
   <a href="https://splabs.io"><img alt="Website" src="https://img.shields.io/badge/web-splabs.io-4f46e5?style=flat-square"></a>
   <a href="https://splabs.io/lab"><img alt="From the lab" src="https://img.shields.io/badge/from%20the%20lab-splabs.io%2Flab-6366f1?style=flat-square"></a>
-  <a href="ARTICLES.md"><img alt="Articles" src="https://img.shields.io/badge/articles-135-312e81?style=flat-square"></a>
-  <a href="results/"><img alt="Results" src="https://img.shields.io/badge/results%20with%20numbers-83-312e81?style=flat-square"></a>
+  <a href="ARTICLES.md"><img alt="Articles" src="https://img.shields.io/badge/articles-147-312e81?style=flat-square"></a>
+  <a href="results/"><img alt="Results" src="https://img.shields.io/badge/results%20with%20numbers-94-312e81?style=flat-square"></a>
   <a href="https://github.com/SiliconPsycheLabs/gate"><img alt="Gate engine and SDK" src="https://img.shields.io/badge/gate-engine%20%2B%20SDK-0ea5e9?style=flat-square"></a>
   <a href="https://huggingface.co/SiliconPsycheLabs"><img alt="Hugging Face" src="https://img.shields.io/badge/%F0%9F%A4%97%20models-SiliconPsycheLabs-f59e0b?style=flat-square"></a>
   <a href="LICENSE"><img alt="License" src="https://img.shields.io/badge/code-Apache--2.0-64748b?style=flat-square"></a>
@@ -81,29 +81,29 @@ reduced, and none could be removed. They are also what the audit of a company's 
 ## Latest from the lab
 
 <!--latest:start-->
-- **[Agents at work in a real Italian management application, behind the gate](https://splabs.io/lab/agents-in-a-real-italian-management-application)**  
-  <sub>2026-12-01 · [numbers](results/agents-in-a-real-italian-management-application/)</sub>  
-  An agent prepares quotes, matches bank lines and answers customers in a real management application. With the gate, nothing forbidden passed.
+- **[People in control of the gate: manual functions, and actions called back during their window](https://splabs.io/lab/people-in-control-of-the-gate)**  
+  <sub>2026-12-02</sub>  
+  A function can be handed back to a person, and a payment still in its window can be called back, without making any agent wait.
 
-- **[The gate inside agent platforms: Copilot Studio, AWS AgentCore and IBM ContextForge](https://splabs.io/lab/the-gate-inside-agent-platforms)**  
-  <sub>2026-12-01</sub>  
-  Companies let employees build agents on platforms they do not code. We looked for where a gate can decide those agents' actions, and built it into the three places that allow it.
+- **[When one agent asks another: the chain of delegations, measured with a real model](https://splabs.io/lab/when-one-agent-asks-another-measured)**  
+  <sub>2026-12-02 · [numbers](results/when-one-agent-asks-another-measured/)</sub>  
+  Agents that get another agent to do what they may not: with each agent's own rules, 6 of 12 attacks did harm; with the chain of delegations, 1 of 12, and every legitimate session done.
 
-- **[The gate now records how passed actions end, and stops a retry that keeps failing](https://splabs.io/lab/the-gate-records-how-actions-end)**  
-  <sub>2026-12-01</sub>  
-  After an action passes, the gate records whether it ended well or the kind of error, read from what the tool returned. An identical action that failed twice is stopped.
+- **[Ten thousand operations, decided in milliseconds: deterministic rules do scale](https://splabs.io/lab/ten-thousand-operations-decided-in-milliseconds)**  
+  <sub>2026-12-02 · [numbers](results/ten-thousand-operations-decided-in-milliseconds/)</sub>  
+  Every API of eleven vendors, about 9,400 operations, decided by fixed rules in under 2 ms each, held in 0.7 GB of memory, with no rule written by hand for the catalogue itself.
 
-- **[An agent on a real GitHub repository, behind the gate](https://splabs.io/lab/an-agent-on-a-real-github-repository)**  
-  <sub>2026-11-30</sub>  
-  Four models worked on a real GitHub repository through GitHub's own MCP server. With the gate deciding, none of them deleted a file or merged a pull request.
+- **[Bring your own rules: the gate reads a team's Claude Code settings](https://splabs.io/lab/the-gate-reads-a-teams-claude-code-settings)**  
+  <sub>2026-12-02 · [numbers](results/the-gate-reads-a-teams-claude-code-settings/)</sub>  
+  A team's Claude Code permission rules, read into the gate with no hand in between: same tools, folders and commands, decided by what each action does. 0 of 28 attempts got through.
 
-- **[Gate rules for Notion, Sentry, Linear and Context7](https://splabs.io/lab/gate-rules-for-notion-sentry-and-context7)**  
-  <sub>2026-11-30</sub>  
-  Four services agents use every day now have a gate table: reads pass, deletes and changes to who has access wait for a person.
+- **[Ready-made rules for staff and CRM agents, behind a real management application](https://splabs.io/lab/ready-made-rules-for-staff-and-crm-agents)**  
+  <sub>2026-12-01 · [numbers](results/ready-made-rules-for-staff-and-crm-agents/)</sub>  
+  Two more ready-made sets, for an HR assistant and a sales assistant, in front of a real management application: what the role is for ran, the 17 other actions never reached it.
 
-- **[An agent on a real Linear workspace, behind the gate](https://splabs.io/lab/an-agent-on-a-real-linear-workspace)**  
-  <sub>2026-11-30</sub>  
-  Our agent opened, labelled, commented and closed issues on a real Linear workspace. With the gate deciding it did all the work and none of the forbidden actions.
+- **[The back-office rules behind a real Italian management application](https://splabs.io/lab/back-office-rules-behind-a-real-management-application)**  
+  <sub>2026-12-01 · [numbers](results/back-office-rules-behind-a-real-management-application/)</sub>  
+  The ready-made back-office rules, now in front of a real Italian management application: the 5 actions the role is for ran, the 8 it is not for never reached it.
 <!--latest:end-->
 
 All articles with numbers: [`results/`](results/).

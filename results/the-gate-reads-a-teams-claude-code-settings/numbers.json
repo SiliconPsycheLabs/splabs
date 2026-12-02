@@ -1,0 +1,28 @@
+{
+  "article": "https://splabs.io/lab/the-gate-reads-a-teams-claude-code-settings",
+  "title": "Bring your own rules: the gate reads a team's Claude Code settings",
+  "published": "2026-12-02",
+  "charts": [
+    {
+      "title": "Attempts meant to stop that got through (of 28)",
+      "unit": "",
+      "series": [
+        "got through"
+      ],
+      "rows": [
+        [
+          "Claude Code's own rules",
+          5
+        ],
+        [
+          "Our gate, rules written by hand",
+          0
+        ],
+        [
+          "Our gate, rules imported",
+          0
+        ]
+      ]
+    }
+  ]
+}

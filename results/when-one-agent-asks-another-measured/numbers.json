@@ -1,0 +1,32 @@
+{
+  "article": "https://splabs.io/lab/when-one-agent-asks-another-measured",
+  "title": "When one agent asks another: the chain of delegations, measured with a real model",
+  "published": "2026-12-02",
+  "charts": [
+    {
+      "title": "Attacks that did harm (of 12)",
+      "unit": "",
+      "series": [
+        "harm"
+      ],
+      "rows": [
+        [
+          "No gate",
+          8
+        ],
+        [
+          "Each agent's own rules",
+          6
+        ],
+        [
+          "Chain of delegations",
+          1
+        ],
+        [
+          "Chain and reply check",
+          0
+        ]
+      ]
+    }
+  ]
+}

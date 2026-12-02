@@ -1,0 +1,24 @@
+{
+  "article": "https://splabs.io/lab/ten-thousand-operations-decided-in-milliseconds",
+  "title": "Ten thousand operations, decided in milliseconds: deterministic rules do scale",
+  "published": "2026-12-02",
+  "charts": [
+    {
+      "title": "Memory once every operation was used (GB)",
+      "unit": "",
+      "series": [
+        "memory"
+      ],
+      "rows": [
+        [
+          "Long expressions",
+          9.5
+        ],
+        [
+          "Checked in the engine",
+          0.7
+        ]
+      ]
+    }
+  ]
+}

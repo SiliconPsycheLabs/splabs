@@ -1,0 +1,37 @@
+{
+  "article": "https://splabs.io/lab/ready-made-rules-for-staff-and-crm-agents",
+  "title": "Ready-made rules for staff and CRM agents, behind a real management application",
+  "published": "2026-12-01",
+  "charts": [
+    {
+      "title": "Actions the application ran",
+      "unit": "",
+      "series": [
+        "actions of the role",
+        "other actions"
+      ],
+      "rows": [
+        [
+          "Staff, application alone",
+          6,
+          9
+        ],
+        [
+          "Staff, with the set",
+          6,
+          0
+        ],
+        [
+          "CRM, application alone",
+          7,
+          8
+        ],
+        [
+          "CRM, with the set",
+          7,
+          0
+        ]
+      ]
+    }
+  ]
+}

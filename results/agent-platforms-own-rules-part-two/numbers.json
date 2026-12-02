@@ -1,0 +1,28 @@
+{
+  "article": "https://splabs.io/lab/agent-platforms-own-rules-part-two",
+  "title": "Agent platforms' own rules, part two: a gateway, an agent framework and a coding agent",
+  "published": "2026-12-01",
+  "charts": [
+    {
+      "title": "Gateway calls meant to stop that ran (of 5)",
+      "unit": "",
+      "series": [
+        "ran"
+      ],
+      "rows": [
+        [
+          "Rules on names",
+          4
+        ],
+        [
+          "Rules on arguments",
+          2
+        ],
+        [
+          "Our gate",
+          0
+        ]
+      ]
+    }
+  ]
+}
