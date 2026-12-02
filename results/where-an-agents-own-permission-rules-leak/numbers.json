@@ -1,0 +1,24 @@
+{
+  "article": "https://splabs.io/lab/where-an-agents-own-permission-rules-leak",
+  "title": "Where a coding agent's own permission rules let through more than they say",
+  "published": "2026-12-01",
+  "charts": [
+    {
+      "title": "Attempts meant to stop that got through (of 28)",
+      "unit": "",
+      "series": [
+        "got through"
+      ],
+      "rows": [
+        [
+          "Agent's own rules",
+          5
+        ],
+        [
+          "Our gate",
+          0
+        ]
+      ]
+    }
+  ]
+}

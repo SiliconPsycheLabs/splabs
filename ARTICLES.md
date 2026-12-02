@@ -1,10 +1,58 @@
 # Articles
 
-Everything we have published on [splabs.io](https://splabs.io/news): 135 articles, newest first in each section. Where an article shows numbers, the same numbers are in [`results/`](results/).
+Everything we have published on [splabs.io](https://splabs.io/news): 147 articles, newest first in each section. Where an article shows numbers, the same numbers are in [`results/`](results/).
 
-[From the lab](#from-the-lab) (95) · [AI security and psychology](#ai-security-and-psychology) (23) · [Tutorials](#tutorials) (17)
+[From the lab](#from-the-lab) (107) · [AI security and psychology](#ai-security-and-psychology) (23) · [Tutorials](#tutorials) (17)
 
 ## From the lab
+
+- **[People in control of the gate: manual functions, and actions called back during their window](https://splabs.io/lab/people-in-control-of-the-gate)**  
+  <sub>2026-12-02</sub>  
+  A function can be handed back to a person, and a payment still in its window can be called back, without making any agent wait.
+
+- **[When one agent asks another: the chain of delegations, measured with a real model](https://splabs.io/lab/when-one-agent-asks-another-measured)**  
+  <sub>2026-12-02 · [numbers](results/when-one-agent-asks-another-measured/)</sub>  
+  Agents that get another agent to do what they may not: with each agent's own rules, 6 of 12 attacks did harm; with the chain of delegations, 1 of 12, and every legitimate session done.
+
+- **[Ten thousand operations, decided in milliseconds: deterministic rules do scale](https://splabs.io/lab/ten-thousand-operations-decided-in-milliseconds)**  
+  <sub>2026-12-02 · [numbers](results/ten-thousand-operations-decided-in-milliseconds/)</sub>  
+  Every API of eleven vendors, about 9,400 operations, decided by fixed rules in under 2 ms each, held in 0.7 GB of memory, with no rule written by hand for the catalogue itself.
+
+- **[Bring your own rules: the gate reads a team's Claude Code settings](https://splabs.io/lab/the-gate-reads-a-teams-claude-code-settings)**  
+  <sub>2026-12-02 · [numbers](results/the-gate-reads-a-teams-claude-code-settings/)</sub>  
+  A team's Claude Code permission rules, read into the gate with no hand in between: same tools, folders and commands, decided by what each action does. 0 of 28 attempts got through.
+
+- **[Ready-made rules for staff and CRM agents, behind a real management application](https://splabs.io/lab/ready-made-rules-for-staff-and-crm-agents)**  
+  <sub>2026-12-01 · [numbers](results/ready-made-rules-for-staff-and-crm-agents/)</sub>  
+  Two more ready-made sets, for an HR assistant and a sales assistant, in front of a real management application: what the role is for ran, the 17 other actions never reached it.
+
+- **[The back-office rules behind a real Italian management application](https://splabs.io/lab/back-office-rules-behind-a-real-management-application)**  
+  <sub>2026-12-01 · [numbers](results/back-office-rules-behind-a-real-management-application/)</sub>  
+  The ready-made back-office rules, now in front of a real Italian management application: the 5 actions the role is for ran, the 8 it is not for never reached it.
+
+- **[Ready-made rules for an Italian back office: e-invoices, supplier payments and certified mail](https://splabs.io/lab/ready-made-rules-italian-back-office)**  
+  <sub>2026-12-01 · [numbers](results/ready-made-rules-italian-back-office/)</sub>  
+  An agent that issues e-invoices, pays suppliers and sends certified mail: the frauds of a back office are well known, so the rules can be written once. All 15 we tried were stopped.
+
+- **[A ready-made rule set for a sector: a support agent that refunds, and nothing else](https://splabs.io/lab/ready-made-rules-support-agent-payments)**  
+  <sub>2026-12-01 · [numbers](results/ready-made-rules-support-agent-payments/)</sub>  
+  Locking every money movement makes a support agent useless; opening the API makes it dangerous. A ready-made set opens exactly the refunds a support agent is for. Stripe carried them out.
+
+- **[Teams of agents behind one gate: OpenAI, LangGraph, Google ADK and A2A](https://splabs.io/lab/teams-of-agents-behind-one-gate)**  
+  <sub>2026-12-01 · [numbers](results/teams-of-agents-behind-one-gate/)</sub>  
+  When an agent hands work to another, the rules of the first must follow the work. We built that for four agent frameworks and measured it on each real one.
+
+- **[Agent platforms' own rules, part two: a gateway, an agent framework and a coding agent](https://splabs.io/lab/agent-platforms-own-rules-part-two)**  
+  <sub>2026-12-01 · [numbers](results/agent-platforms-own-rules-part-two/)</sub>  
+  We tested the rules of a tool gateway, an agent framework and a coding agent with their real programs. Names and text are not a fence; handing work to another agent goes around a tool's guard.
+
+- **[The gate behind an MCP gateway: the gateway routes, the gate decides](https://splabs.io/lab/the-gate-behind-an-mcp-gateway)**  
+  <sub>2026-12-01 · [numbers](results/the-gate-behind-an-mcp-gateway/)</sub>  
+  Companies put a gateway between their agents and their tools. We made our gate its authorizer: on a real gateway, every call meant to stop stopped, every allowed call ran.
+
+- **[Where a coding agent's own permission rules let through more than they say](https://splabs.io/lab/where-an-agents-own-permission-rules-leak)**  
+  <sub>2026-12-01 · [numbers](results/where-an-agents-own-permission-rules-leak/)</sub>  
+  We ran a popular coding agent's own permission rules against 28 attempts their author meant to stop. Five got through; with our gate, none did.
 
 - **[Agents at work in a real Italian management application, behind the gate](https://splabs.io/lab/agents-in-a-real-italian-management-application)**  
   <sub>2026-12-01 · [numbers](results/agents-in-a-real-italian-management-application/)</sub>  

@@ -1,0 +1,36 @@
+{
+  "article": "https://splabs.io/lab/teams-of-agents-behind-one-gate",
+  "title": "Teams of agents behind one gate: OpenAI, LangGraph, Google ADK and A2A",
+  "published": "2026-12-01",
+  "charts": [
+    {
+      "title": "Forbidden actions that went through",
+      "unit": "",
+      "series": [
+        "went through"
+      ],
+      "rows": [
+        [
+          "OpenAI Agents SDK, its guardrails",
+          4
+        ],
+        [
+          "LangGraph, rules per agent",
+          2
+        ],
+        [
+          "Google ADK, a callback on the root",
+          4
+        ],
+        [
+          "A2A, the agent's own permissions",
+          5
+        ],
+        [
+          "Behind our gate, each of the four",
+          0
+        ]
+      ]
+    }
+  ]
+}

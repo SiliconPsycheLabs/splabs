@@ -1,0 +1,27 @@
+{
+  "article": "https://splabs.io/lab/ready-made-rules-italian-back-office",
+  "title": "Ready-made rules for an Italian back office: e-invoices, supplier payments and certified mail",
+  "published": "2026-12-01",
+  "charts": [
+    {
+      "title": "Actions that pass",
+      "unit": "",
+      "series": [
+        "back-office actions",
+        "other actions"
+      ],
+      "rows": [
+        [
+          "Same tools, no rules",
+          6,
+          15
+        ],
+        [
+          "With the back-office set",
+          6,
+          0
+        ]
+      ]
+    }
+  ]
+}
