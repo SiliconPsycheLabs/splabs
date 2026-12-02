@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://splabs.io"><img alt="Website" src="https://img.shields.io/badge/web-splabs.io-4f46e5?style=flat-square"></a>
   <a href="https://splabs.io/lab"><img alt="From the lab" src="https://img.shields.io/badge/from%20the%20lab-splabs.io%2Flab-6366f1?style=flat-square"></a>
-  <a href="ARTICLES.md"><img alt="Articles" src="https://img.shields.io/badge/articles-148-312e81?style=flat-square"></a>
+  <a href="ARTICLES.md"><img alt="Articles" src="https://img.shields.io/badge/articles-149-312e81?style=flat-square"></a>
   <a href="results/"><img alt="Results" src="https://img.shields.io/badge/results%20with%20numbers-94-312e81?style=flat-square"></a>
   <a href="https://github.com/SiliconPsycheLabs/gate"><img alt="Gate engine and SDK" src="https://img.shields.io/badge/gate-engine%20%2B%20SDK-0ea5e9?style=flat-square"></a>
   <a href="https://huggingface.co/SiliconPsycheLabs"><img alt="Hugging Face" src="https://img.shields.io/badge/%F0%9F%A4%97%20models-SiliconPsycheLabs-f59e0b?style=flat-square"></a>
@@ -81,6 +81,10 @@ reduced, and none could be removed. They are also what the audit of a company's 
 ## Latest from the lab
 
 <!--latest:start-->
+- **[The gate on your own machine: one command, in front of Claude Code, Codex and OpenClaw](https://splabs.io/lab/the-gate-on-your-own-machine)**  
+  <sub>2026-12-02</sub>  
+  One command puts the gate in front of the coding agents on a laptop: no server, no key, and the agent cannot switch it off.
+
 - **[Closed after a colleague's test: credentials out of the log, git's own files in every spelling](https://splabs.io/lab/closed-after-a-colleagues-test)**  
   <sub>2026-12-02</sub>  
   An in-depth test found ways around the gate. Fixed: credentials no longer kept in the decision log, git's own files closed in every spelling, no call run as approved when nobody approved it.
@@ -100,10 +104,6 @@ reduced, and none could be removed. They are also what the audit of a company's 
 - **[Bring your own rules: the gate reads a team's Claude Code settings](https://splabs.io/lab/the-gate-reads-a-teams-claude-code-settings)**  
   <sub>2026-12-02 · [numbers](results/the-gate-reads-a-teams-claude-code-settings/)</sub>  
   A team's Claude Code permission rules, read into the gate with no hand in between: same tools, folders and commands, decided by what each action does. 0 of 28 attempts got through.
-
-- **[Ready-made rules for staff and CRM agents, behind a real management application](https://splabs.io/lab/ready-made-rules-for-staff-and-crm-agents)**  
-  <sub>2026-12-01 · [numbers](results/ready-made-rules-for-staff-and-crm-agents/)</sub>  
-  Two more ready-made sets, for an HR assistant and a sales assistant, in front of a real management application: what the role is for ran, the 17 other actions never reached it.
 <!--latest:end-->
 
 All articles with numbers: [`results/`](results/).
