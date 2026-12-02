@@ -1,10 +1,14 @@
 # Articles
 
-Everything we have published on [splabs.io](https://splabs.io/news): 147 articles, newest first in each section. Where an article shows numbers, the same numbers are in [`results/`](results/).
+Everything we have published on [splabs.io](https://splabs.io/news): 148 articles, newest first in each section. Where an article shows numbers, the same numbers are in [`results/`](results/).
 
-[From the lab](#from-the-lab) (107) · [AI security and psychology](#ai-security-and-psychology) (23) · [Tutorials](#tutorials) (17)
+[From the lab](#from-the-lab) (108) · [AI security and psychology](#ai-security-and-psychology) (23) · [Tutorials](#tutorials) (17)
 
 ## From the lab
+
+- **[Closed after a colleague's test: credentials out of the log, git's own files in every spelling](https://splabs.io/lab/closed-after-a-colleagues-test)**  
+  <sub>2026-12-02</sub>  
+  An in-depth test found ways around the gate. Fixed: credentials no longer kept in the decision log, git's own files closed in every spelling, no call run as approved when nobody approved it.
 
 - **[People in control of the gate: manual functions, and actions called back during their window](https://splabs.io/lab/people-in-control-of-the-gate)**  
   <sub>2026-12-02</sub>  
