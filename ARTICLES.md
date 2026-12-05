@@ -1,10 +1,14 @@
 # Articles
 
-Everything we have published on [splabs.io](https://splabs.io/news): 153 articles, newest first in each section. Where an article shows numbers, the same numbers are in [`results/`](results/).
+Everything we have published on [splabs.io](https://splabs.io/news): 154 articles, newest first in each section. Where an article shows numbers, the same numbers are in [`results/`](results/).
 
-[From the lab](#from-the-lab) (113) · [AI security and psychology](#ai-security-and-psychology) (23) · [Tutorials](#tutorials) (17)
+[From the lab](#from-the-lab) (114) · [AI security and psychology](#ai-security-and-psychology) (23) · [Tutorials](#tutorials) (17)
 
 ## From the lab
+
+- **[A ready set of rules for database and security-testing agents: nothing waits for a person by default](https://splabs.io/lab/a-ready-rule-set-nothing-to-a-person-by-default)**  
+  <sub>2026-12-05</sub>  
+  The gate's rule sets for database and security-testing agents now answer every command themselves: it passes, it is refused, or it is one the owner chose to confirm.
 
 - **[Watched operations, sealed: pentest work behind the gate, and a SOC view for the people who answer for it](https://splabs.io/lab/watched-operations-and-a-soc-view-on-the-gate)**  
   <sub>2026-12-05 · [numbers](results/watched-operations-and-a-soc-view-on-the-gate/)</sub>  

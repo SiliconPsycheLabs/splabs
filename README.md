@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://splabs.io"><img alt="Website" src="https://img.shields.io/badge/web-splabs.io-4f46e5?style=flat-square"></a>
   <a href="https://splabs.io/lab"><img alt="From the lab" src="https://img.shields.io/badge/from%20the%20lab-splabs.io%2Flab-6366f1?style=flat-square"></a>
-  <a href="ARTICLES.md"><img alt="Articles" src="https://img.shields.io/badge/articles-153-312e81?style=flat-square"></a>
+  <a href="ARTICLES.md"><img alt="Articles" src="https://img.shields.io/badge/articles-154-312e81?style=flat-square"></a>
   <a href="results/"><img alt="Results" src="https://img.shields.io/badge/results%20with%20numbers-97-312e81?style=flat-square"></a>
   <a href="https://github.com/SiliconPsycheLabs/gate"><img alt="Gate engine and SDK" src="https://img.shields.io/badge/gate-engine%20%2B%20SDK-0ea5e9?style=flat-square"></a>
   <a href="https://huggingface.co/SiliconPsycheLabs"><img alt="Hugging Face" src="https://img.shields.io/badge/%F0%9F%A4%97%20models-SiliconPsycheLabs-f59e0b?style=flat-square"></a>
@@ -81,6 +81,10 @@ reduced, and none could be removed. They are also what the audit of a company's 
 ## Latest from the lab
 
 <!--latest:start-->
+- **[A ready set of rules for database and security-testing agents: nothing waits for a person by default](https://splabs.io/lab/a-ready-rule-set-nothing-to-a-person-by-default)**  
+  <sub>2026-12-05</sub>  
+  The gate's rule sets for database and security-testing agents now answer every command themselves: it passes, it is refused, or it is one the owner chose to confirm.
+
 - **[Watched operations, sealed: pentest work behind the gate, and a SOC view for the people who answer for it](https://splabs.io/lab/watched-operations-and-a-soc-view-on-the-gate)**  
   <sub>2026-12-05 · [numbers](results/watched-operations-and-a-soc-view-on-the-gate/)</sub>  
   Rules can now name the operations to watch, such as a pentest agent's attacks. Each is sealed with its own entry, and a SOC view lets people open, withdraw and roll back.
@@ -100,10 +104,6 @@ reduced, and none could be removed. They are also what the audit of a company's 
 - **[The gate on your own machine: one command, in front of Claude Code, Codex and OpenClaw](https://splabs.io/lab/the-gate-on-your-own-machine)**  
   <sub>2026-12-02</sub>  
   One command puts the gate in front of the coding agents on a laptop: no server, no key, and the agent cannot switch it off.
-
-- **[Closed after a colleague's test: credentials out of the log, git's own files in every spelling](https://splabs.io/lab/closed-after-a-colleagues-test)**  
-  <sub>2026-12-02</sub>  
-  An in-depth test found ways around the gate. Fixed: credentials no longer kept in the decision log, git's own files closed in every spelling, no call run as approved when nobody approved it.
 <!--latest:end-->
 
 All articles with numbers: [`results/`](results/).
