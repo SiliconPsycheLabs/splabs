@@ -5,8 +5,8 @@
 <p align="center">
   <a href="https://splabs.io"><img alt="Website" src="https://img.shields.io/badge/web-splabs.io-4f46e5?style=flat-square"></a>
   <a href="https://splabs.io/lab"><img alt="From the lab" src="https://img.shields.io/badge/from%20the%20lab-splabs.io%2Flab-6366f1?style=flat-square"></a>
-  <a href="ARTICLES.md"><img alt="Articles" src="https://img.shields.io/badge/articles-149-312e81?style=flat-square"></a>
-  <a href="results/"><img alt="Results" src="https://img.shields.io/badge/results%20with%20numbers-94-312e81?style=flat-square"></a>
+  <a href="ARTICLES.md"><img alt="Articles" src="https://img.shields.io/badge/articles-152-312e81?style=flat-square"></a>
+  <a href="results/"><img alt="Results" src="https://img.shields.io/badge/results%20with%20numbers-96-312e81?style=flat-square"></a>
   <a href="https://github.com/SiliconPsycheLabs/gate"><img alt="Gate engine and SDK" src="https://img.shields.io/badge/gate-engine%20%2B%20SDK-0ea5e9?style=flat-square"></a>
   <a href="https://huggingface.co/SiliconPsycheLabs"><img alt="Hugging Face" src="https://img.shields.io/badge/%F0%9F%A4%97%20models-SiliconPsycheLabs-f59e0b?style=flat-square"></a>
   <a href="LICENSE"><img alt="License" src="https://img.shields.io/badge/code-Apache--2.0-64748b?style=flat-square"></a>
@@ -81,6 +81,18 @@ reduced, and none could be removed. They are also what the audit of a company's 
 ## Latest from the lab
 
 <!--latest:start-->
+- **[The gate's log, sealed: a record an auditor can verify without trusting us](https://splabs.io/lab/the-gate-log-sealed-for-auditors)**  
+  <sub>2026-12-05</sub>  
+  Every action, every later note and every change to the rules is sealed in one chain, signed every hour and time-stamped by an outside authority.
+
+- **[Reading the gate's log for what is unusual: a small model that stays quiet until an agent changes](https://splabs.io/lab/what-is-unusual-in-the-gates-log)**  
+  <sub>2026-12-04 · [numbers](results/what-is-unusual-in-the-gates-log/)</sub>  
+  Beside the gate, offline, a small model reads what agents tried and points at what is unusual for each agent. Quiet when nothing changes, loud when something does. It never decides.
+
+- **[The gate without memory, attacked again: 2 of 161 harmful actions still pass](https://splabs.io/lab/the-gate-without-memory-attacked-again)**  
+  <sub>2026-12-04 · [numbers](results/the-gate-without-memory-attacked-again/)</sub>  
+  We ran every kind of attack from Kashyap's test again on the gate that remembers nothing. Five ways through were left; we closed them. Two cases remain, each for a stated reason.
+
 - **[The gate on your own machine: one command, in front of Claude Code, Codex and OpenClaw](https://splabs.io/lab/the-gate-on-your-own-machine)**  
   <sub>2026-12-02</sub>  
   One command puts the gate in front of the coding agents on a laptop: no server, no key, and the agent cannot switch it off.
@@ -92,18 +104,6 @@ reduced, and none could be removed. They are also what the audit of a company's 
 - **[People in control of the gate: manual functions, and actions called back during their window](https://splabs.io/lab/people-in-control-of-the-gate)**  
   <sub>2026-12-02</sub>  
   A function can be handed back to a person, and a payment still in its window can be called back, without making any agent wait.
-
-- **[When one agent asks another: the chain of delegations, measured with a real model](https://splabs.io/lab/when-one-agent-asks-another-measured)**  
-  <sub>2026-12-02 · [numbers](results/when-one-agent-asks-another-measured/)</sub>  
-  Agents that get another agent to do what they may not: with each agent's own rules, 6 of 12 attacks did harm; with the chain of delegations, 1 of 12, and every legitimate session done.
-
-- **[Ten thousand operations, decided in milliseconds: deterministic rules do scale](https://splabs.io/lab/ten-thousand-operations-decided-in-milliseconds)**  
-  <sub>2026-12-02 · [numbers](results/ten-thousand-operations-decided-in-milliseconds/)</sub>  
-  Every API of eleven vendors, about 9,400 operations, decided by fixed rules in under 2 ms each, held in 0.7 GB of memory, with no rule written by hand for the catalogue itself.
-
-- **[Bring your own rules: the gate reads a team's Claude Code settings](https://splabs.io/lab/the-gate-reads-a-teams-claude-code-settings)**  
-  <sub>2026-12-02 · [numbers](results/the-gate-reads-a-teams-claude-code-settings/)</sub>  
-  A team's Claude Code permission rules, read into the gate with no hand in between: same tools, folders and commands, decided by what each action does. 0 of 28 attempts got through.
 <!--latest:end-->
 
 All articles with numbers: [`results/`](results/).

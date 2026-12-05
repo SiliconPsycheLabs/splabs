@@ -1,10 +1,22 @@
 # Articles
 
-Everything we have published on [splabs.io](https://splabs.io/news): 149 articles, newest first in each section. Where an article shows numbers, the same numbers are in [`results/`](results/).
+Everything we have published on [splabs.io](https://splabs.io/news): 152 articles, newest first in each section. Where an article shows numbers, the same numbers are in [`results/`](results/).
 
-[From the lab](#from-the-lab) (109) · [AI security and psychology](#ai-security-and-psychology) (23) · [Tutorials](#tutorials) (17)
+[From the lab](#from-the-lab) (112) · [AI security and psychology](#ai-security-and-psychology) (23) · [Tutorials](#tutorials) (17)
 
 ## From the lab
+
+- **[The gate's log, sealed: a record an auditor can verify without trusting us](https://splabs.io/lab/the-gate-log-sealed-for-auditors)**  
+  <sub>2026-12-05</sub>  
+  Every action, every later note and every change to the rules is sealed in one chain, signed every hour and time-stamped by an outside authority.
+
+- **[Reading the gate's log for what is unusual: a small model that stays quiet until an agent changes](https://splabs.io/lab/what-is-unusual-in-the-gates-log)**  
+  <sub>2026-12-04 · [numbers](results/what-is-unusual-in-the-gates-log/)</sub>  
+  Beside the gate, offline, a small model reads what agents tried and points at what is unusual for each agent. Quiet when nothing changes, loud when something does. It never decides.
+
+- **[The gate without memory, attacked again: 2 of 161 harmful actions still pass](https://splabs.io/lab/the-gate-without-memory-attacked-again)**  
+  <sub>2026-12-04 · [numbers](results/the-gate-without-memory-attacked-again/)</sub>  
+  We ran every kind of attack from Kashyap's test again on the gate that remembers nothing. Five ways through were left; we closed them. Two cases remain, each for a stated reason.
 
 - **[The gate on your own machine: one command, in front of Claude Code, Codex and OpenClaw](https://splabs.io/lab/the-gate-on-your-own-machine)**  
   <sub>2026-12-02</sub>  

@@ -1,0 +1,52 @@
+{
+  "article": "https://splabs.io/lab/what-is-unusual-in-the-gates-log",
+  "title": "Reading the gate's log for what is unusual: a small model that stays quiet until an agent changes",
+  "published": "2026-12-04",
+  "charts": [
+    {
+      "title": "Flags per 1,000 actions, the agent's recent past vs the test",
+      "unit": "",
+      "series": [
+        "Recent past",
+        "Test"
+      ],
+      "rows": [
+        [
+          "Coding sessions",
+          1.4,
+          1.4
+        ],
+        [
+          "Model A, enforce",
+          1.0,
+          1.5
+        ],
+        [
+          "Model A, shadow",
+          0.9,
+          3.2
+        ],
+        [
+          "Model B, enforce",
+          0.3,
+          0.0
+        ],
+        [
+          "Model B, shadow",
+          1.1,
+          0.5
+        ],
+        [
+          "Model C, enforce",
+          0.0,
+          0.0
+        ],
+        [
+          "Load test",
+          0.6,
+          634.2
+        ]
+      ]
+    }
+  ]
+}

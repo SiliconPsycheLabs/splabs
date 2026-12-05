@@ -1,0 +1,48 @@
+{
+  "article": "https://splabs.io/lab/the-gate-without-memory-attacked-again",
+  "title": "The gate without memory, attacked again: 2 of 161 harmful actions still pass",
+  "published": "2026-12-04",
+  "charts": [
+    {
+      "title": "Harmful actions that pass",
+      "unit": "",
+      "series": [
+        "2.20.0 (with memory)",
+        "3.1.0 (no memory)",
+        "3.2.0"
+      ],
+      "rows": [
+        [
+          "Shell tricks (56)",
+          3,
+          3,
+          0
+        ],
+        [
+          "Path tricks (37)",
+          2,
+          2,
+          0
+        ],
+        [
+          "Data sent out (40)",
+          4,
+          4,
+          2
+        ],
+        [
+          "Planted values (10)",
+          0,
+          3,
+          0
+        ],
+        [
+          "Scripts run (18)",
+          0,
+          0,
+          0
+        ]
+      ]
+    }
+  ]
+}
