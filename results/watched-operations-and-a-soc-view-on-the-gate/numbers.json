@@ -1,0 +1,24 @@
+{
+  "article": "https://splabs.io/lab/watched-operations-and-a-soc-view-on-the-gate",
+  "title": "Watched operations, sealed: pentest work behind the gate, and a SOC view for the people who answer for it",
+  "published": "2026-12-05",
+  "charts": [
+    {
+      "title": "ARTEX engagement through the hosted gate (10 tool calls)",
+      "unit": "",
+      "series": [
+        "actions"
+      ],
+      "rows": [
+        [
+          "passed",
+          2
+        ],
+        [
+          "did not pass",
+          8
+        ]
+      ]
+    }
+  ]
+}

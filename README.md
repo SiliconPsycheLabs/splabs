@@ -5,8 +5,8 @@
 <p align="center">
   <a href="https://splabs.io"><img alt="Website" src="https://img.shields.io/badge/web-splabs.io-4f46e5?style=flat-square"></a>
   <a href="https://splabs.io/lab"><img alt="From the lab" src="https://img.shields.io/badge/from%20the%20lab-splabs.io%2Flab-6366f1?style=flat-square"></a>
-  <a href="ARTICLES.md"><img alt="Articles" src="https://img.shields.io/badge/articles-152-312e81?style=flat-square"></a>
-  <a href="results/"><img alt="Results" src="https://img.shields.io/badge/results%20with%20numbers-96-312e81?style=flat-square"></a>
+  <a href="ARTICLES.md"><img alt="Articles" src="https://img.shields.io/badge/articles-153-312e81?style=flat-square"></a>
+  <a href="results/"><img alt="Results" src="https://img.shields.io/badge/results%20with%20numbers-97-312e81?style=flat-square"></a>
   <a href="https://github.com/SiliconPsycheLabs/gate"><img alt="Gate engine and SDK" src="https://img.shields.io/badge/gate-engine%20%2B%20SDK-0ea5e9?style=flat-square"></a>
   <a href="https://huggingface.co/SiliconPsycheLabs"><img alt="Hugging Face" src="https://img.shields.io/badge/%F0%9F%A4%97%20models-SiliconPsycheLabs-f59e0b?style=flat-square"></a>
   <a href="LICENSE"><img alt="License" src="https://img.shields.io/badge/code-Apache--2.0-64748b?style=flat-square"></a>
@@ -81,6 +81,10 @@ reduced, and none could be removed. They are also what the audit of a company's 
 ## Latest from the lab
 
 <!--latest:start-->
+- **[Watched operations, sealed: pentest work behind the gate, and a SOC view for the people who answer for it](https://splabs.io/lab/watched-operations-and-a-soc-view-on-the-gate)**  
+  <sub>2026-12-05 · [numbers](results/watched-operations-and-a-soc-view-on-the-gate/)</sub>  
+  Rules can now name the operations to watch, such as a pentest agent's attacks. Each is sealed with its own entry, and a SOC view lets people open, withdraw and roll back.
+
 - **[The gate's log, sealed: a record an auditor can verify without trusting us](https://splabs.io/lab/the-gate-log-sealed-for-auditors)**  
   <sub>2026-12-05</sub>  
   Every action, every later note and every change to the rules is sealed in one chain, signed every hour and time-stamped by an outside authority.
@@ -100,10 +104,6 @@ reduced, and none could be removed. They are also what the audit of a company's 
 - **[Closed after a colleague's test: credentials out of the log, git's own files in every spelling](https://splabs.io/lab/closed-after-a-colleagues-test)**  
   <sub>2026-12-02</sub>  
   An in-depth test found ways around the gate. Fixed: credentials no longer kept in the decision log, git's own files closed in every spelling, no call run as approved when nobody approved it.
-
-- **[People in control of the gate: manual functions, and actions called back during their window](https://splabs.io/lab/people-in-control-of-the-gate)**  
-  <sub>2026-12-02</sub>  
-  A function can be handed back to a person, and a payment still in its window can be called back, without making any agent wait.
 <!--latest:end-->
 
 All articles with numbers: [`results/`](results/).

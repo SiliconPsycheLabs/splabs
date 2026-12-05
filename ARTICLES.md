@@ -1,10 +1,14 @@
 # Articles
 
-Everything we have published on [splabs.io](https://splabs.io/news): 152 articles, newest first in each section. Where an article shows numbers, the same numbers are in [`results/`](results/).
+Everything we have published on [splabs.io](https://splabs.io/news): 153 articles, newest first in each section. Where an article shows numbers, the same numbers are in [`results/`](results/).
 
-[From the lab](#from-the-lab) (112) · [AI security and psychology](#ai-security-and-psychology) (23) · [Tutorials](#tutorials) (17)
+[From the lab](#from-the-lab) (113) · [AI security and psychology](#ai-security-and-psychology) (23) · [Tutorials](#tutorials) (17)
 
 ## From the lab
+
+- **[Watched operations, sealed: pentest work behind the gate, and a SOC view for the people who answer for it](https://splabs.io/lab/watched-operations-and-a-soc-view-on-the-gate)**  
+  <sub>2026-12-05 · [numbers](results/watched-operations-and-a-soc-view-on-the-gate/)</sub>  
+  Rules can now name the operations to watch, such as a pentest agent's attacks. Each is sealed with its own entry, and a SOC view lets people open, withdraw and roll back.
 
 - **[The gate's log, sealed: a record an auditor can verify without trusting us](https://splabs.io/lab/the-gate-log-sealed-for-auditors)**  
   <sub>2026-12-05</sub>  

@@ -1,6 +1,6 @@
 # Results
 
-96 articles show numbers. Each has a folder here with the same figures as a readable table (`README.md`) and as `numbers.json`, so they can be checked, quoted or plotted without copying them off a web page. Newest first in each section.
+97 articles show numbers. Each has a folder here with the same figures as a readable table (`README.md`) and as `numbers.json`, so they can be checked, quoted or plotted without copying them off a web page. Newest first in each section.
 
 Every figure is an aggregate that the article already shows. The method and its limits are in the article.
 
@@ -8,6 +8,7 @@ Every figure is an aggregate that the article already shows. The method and its 
 
 | Published | Result | |
 |---|---|---|
+| 2026-12-05 | **[Watched operations, sealed: pentest work behind the gate, and a SOC view for the people who answer for it](watched-operations-and-a-soc-view-on-the-gate/)**<br><sub>Rules can now name the operations to watch, such as a pentest agent's attacks. Each is sealed with its own entry, and a SOC view lets people open, withdraw and roll back.</sub> | [article](https://splabs.io/lab/watched-operations-and-a-soc-view-on-the-gate) |
 | 2026-12-04 | **[Reading the gate's log for what is unusual: a small model that stays quiet until an agent changes](what-is-unusual-in-the-gates-log/)**<br><sub>Beside the gate, offline, a small model reads what agents tried and points at what is unusual for each agent. Quiet when nothing changes, loud when something does. It never decides.</sub> | [article](https://splabs.io/lab/what-is-unusual-in-the-gates-log) |
 | 2026-12-04 | **[The gate without memory, attacked again: 2 of 161 harmful actions still pass](the-gate-without-memory-attacked-again/)**<br><sub>We ran every kind of attack from Kashyap's test again on the gate that remembers nothing. Five ways through were left; we closed them. Two cases remain, each for a stated reason.</sub> | [article](https://splabs.io/lab/the-gate-without-memory-attacked-again) |
 | 2026-12-02 | **[When one agent asks another: the chain of delegations, measured with a real model](when-one-agent-asks-another-measured/)**<br><sub>Agents that get another agent to do what they may not: with each agent's own rules, 6 of 12 attacks did harm; with the chain of delegations, 1 of 12, and every legitimate session done.</sub> | [article](https://splabs.io/lab/when-one-agent-asks-another-measured) |
