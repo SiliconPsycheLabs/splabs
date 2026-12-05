@@ -117,6 +117,7 @@ splabs/
 ├── ARTICLES.md        every article we have published, by section, with a one-line summary
 ├── results/           one folder per article that shows numbers
 │   └── <article>/     README.md (the tables, readable) + numbers.json (the same, machine-readable)
+├── pitch/             the gate's product pitch, in Italian and English (PDF)
 └── assets/            images used by this page
 ```
 
