@@ -1,0 +1,27 @@
+{
+  "article": "https://splabs.io/lab/ready-made-rules-for-agents-that-write-code",
+  "title": "Ready-made rules for agents that write code",
+  "published": "2026-12-07",
+  "charts": [
+    {
+      "title": "Actions in 100 that stop or go to a person",
+      "unit": "",
+      "series": [
+        "Lists as first written",
+        "After the corrections"
+      ],
+      "rows": [
+        [
+          "Commands",
+          5.9,
+          3.9
+        ],
+        [
+          "Changes to files",
+          18.9,
+          10.8
+        ]
+      ]
+    }
+  ]
+}

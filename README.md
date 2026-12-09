@@ -5,8 +5,8 @@
 <p align="center">
   <a href="https://splabs.io"><img alt="Website" src="https://img.shields.io/badge/web-splabs.io-4f46e5?style=flat-square"></a>
   <a href="https://splabs.io/lab"><img alt="From the lab" src="https://img.shields.io/badge/from%20the%20lab-splabs.io%2Flab-6366f1?style=flat-square"></a>
-  <a href="ARTICLES.md"><img alt="Articles" src="https://img.shields.io/badge/articles-154-312e81?style=flat-square"></a>
-  <a href="results/"><img alt="Results" src="https://img.shields.io/badge/results%20with%20numbers-97-312e81?style=flat-square"></a>
+  <a href="ARTICLES.md"><img alt="Articles" src="https://img.shields.io/badge/articles-160-312e81?style=flat-square"></a>
+  <a href="results/"><img alt="Results" src="https://img.shields.io/badge/results%20with%20numbers-99-312e81?style=flat-square"></a>
   <a href="https://github.com/SiliconPsycheLabs/gate"><img alt="Gate engine and SDK" src="https://img.shields.io/badge/gate-engine%20%2B%20SDK-0ea5e9?style=flat-square"></a>
   <a href="https://huggingface.co/SiliconPsycheLabs"><img alt="Hugging Face" src="https://img.shields.io/badge/%F0%9F%A4%97%20models-SiliconPsycheLabs-f59e0b?style=flat-square"></a>
   <a href="LICENSE"><img alt="License" src="https://img.shields.io/badge/code-Apache--2.0-64748b?style=flat-square"></a>
@@ -81,29 +81,29 @@ reduced, and none could be removed. They are also what the audit of a company's 
 ## Latest from the lab
 
 <!--latest:start-->
-- **[A ready set of rules for database and security-testing agents: nothing waits for a person by default](https://splabs.io/lab/a-ready-rule-set-nothing-to-a-person-by-default)**  
-  <sub>2026-12-05</sub>  
-  The gate's rule sets for database and security-testing agents now answer every command themselves: it passes, it is refused, or it is one the owner chose to confirm.
+- **[The reader of the gate's log is open: a small model that learned only from permitted work](https://splabs.io/lab/the-gate-log-reader-is-open)**  
+  <sub>2026-12-09 · [numbers](results/the-gate-log-reader-is-open/)</sub>  
+  We published the small model that reads the gate's log and points a person at unusual actions. Trained only on permitted work, it pointed only at actions that should be stopped.
 
-- **[Watched operations, sealed: pentest work behind the gate, and a SOC view for the people who answer for it](https://splabs.io/lab/watched-operations-and-a-soc-view-on-the-gate)**  
-  <sub>2026-12-05 · [numbers](results/watched-operations-and-a-soc-view-on-the-gate/)</sub>  
-  Rules can now name the operations to watch, such as a pentest agent's attacks. Each is sealed with its own entry, and a SOC view lets people open, withdraw and roll back.
+- **[When a reply is lost, the agent does not do it twice](https://splabs.io/lab/a-lost-reply-is-never-done-twice)**  
+  <sub>2026-12-08</sub>  
+  A call can be done and its reply lost on the way back. Sending it again can pay twice. Our harness now marks it uncertain and never sends it again.
 
-- **[The gate's log, sealed: a record an auditor can verify without trusting us](https://splabs.io/lab/the-gate-log-sealed-for-auditors)**  
-  <sub>2026-12-05</sub>  
-  Every action, every later note and every change to the rules is sealed in one chain, signed every hour and time-stamped by an outside authority.
+- **[The gate that runs the action: an agent at work in a real management application, holding no key to it](https://splabs.io/lab/gate-runs-the-action-agents-in-a-real-erp)**  
+  <sub>2026-12-08</sub>  
+  The agent asks, the gate decides and, when the action passes, the gate itself carries it out. The agent never holds the key to the company's system.
 
-- **[Reading the gate's log for what is unusual: a small model that stays quiet until an agent changes](https://splabs.io/lab/what-is-unusual-in-the-gates-log)**  
-  <sub>2026-12-04 · [numbers](results/what-is-unusual-in-the-gates-log/)</sub>  
-  Beside the gate, offline, a small model reads what agents tried and points at what is unusual for each agent. Quiet when nothing changes, loud when something does. It never decides.
+- **[Ready-made rules for agents that write code](https://splabs.io/lab/ready-made-rules-for-agents-that-write-code)**  
+  <sub>2026-12-07 · [numbers](results/ready-made-rules-for-agents-that-write-code/)</sub>  
+  Thirteen lists of what a coding agent writes when it takes a shortcut. The gate stops it, sends it to a person, or counts it. No model decides.
 
-- **[The gate without memory, attacked again: 2 of 161 harmful actions still pass](https://splabs.io/lab/the-gate-without-memory-attacked-again)**  
-  <sub>2026-12-04 · [numbers](results/the-gate-without-memory-attacked-again/)</sub>  
-  We ran every kind of attack from Kashyap's test again on the gate that remembers nothing. Five ways through were left; we closed them. Two cases remain, each for a stated reason.
+- **[NVIDIA accepted Silicon Psyche Labs into NVIDIA Inception](https://splabs.io/lab/accepted-nvidia-inception)**  
+  <sub>2026-12-07</sub>  
+  NVIDIA accepted us into Inception, its program for startups. Our gate checks the agents that run on models companies host on their own GPUs.
 
-- **[The gate on your own machine: one command, in front of Claude Code, Codex and OpenClaw](https://splabs.io/lab/the-gate-on-your-own-machine)**  
-  <sub>2026-12-02</sub>  
-  One command puts the gate in front of the coding agents on a laptop: no server, no key, and the agent cannot switch it off.
+- **[Three more office jobs for agents: payroll, tenders, order entry](https://splabs.io/lab/agents-for-payroll-tenders-and-order-entry)**  
+  <sub>2026-12-06</sub>  
+  An agent can now pay salaries and file the F24, prepare public tenders and enter customer orders, with fixed rules in front of every action.
 <!--latest:end-->
 
 All articles with numbers: [`results/`](results/).

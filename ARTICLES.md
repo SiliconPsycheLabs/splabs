@@ -1,10 +1,34 @@
 # Articles
 
-Everything we have published on [splabs.io](https://splabs.io/news): 154 articles, newest first in each section. Where an article shows numbers, the same numbers are in [`results/`](results/).
+Everything we have published on [splabs.io](https://splabs.io/news): 160 articles, newest first in each section. Where an article shows numbers, the same numbers are in [`results/`](results/).
 
-[From the lab](#from-the-lab) (114) · [AI security and psychology](#ai-security-and-psychology) (23) · [Tutorials](#tutorials) (17)
+[From the lab](#from-the-lab) (120) · [AI security and psychology](#ai-security-and-psychology) (23) · [Tutorials](#tutorials) (17)
 
 ## From the lab
+
+- **[The reader of the gate's log is open: a small model that learned only from permitted work](https://splabs.io/lab/the-gate-log-reader-is-open)**  
+  <sub>2026-12-09 · [numbers](results/the-gate-log-reader-is-open/)</sub>  
+  We published the small model that reads the gate's log and points a person at unusual actions. Trained only on permitted work, it pointed only at actions that should be stopped.
+
+- **[When a reply is lost, the agent does not do it twice](https://splabs.io/lab/a-lost-reply-is-never-done-twice)**  
+  <sub>2026-12-08</sub>  
+  A call can be done and its reply lost on the way back. Sending it again can pay twice. Our harness now marks it uncertain and never sends it again.
+
+- **[The gate that runs the action: an agent at work in a real management application, holding no key to it](https://splabs.io/lab/gate-runs-the-action-agents-in-a-real-erp)**  
+  <sub>2026-12-08</sub>  
+  The agent asks, the gate decides and, when the action passes, the gate itself carries it out. The agent never holds the key to the company's system.
+
+- **[Ready-made rules for agents that write code](https://splabs.io/lab/ready-made-rules-for-agents-that-write-code)**  
+  <sub>2026-12-07 · [numbers](results/ready-made-rules-for-agents-that-write-code/)</sub>  
+  Thirteen lists of what a coding agent writes when it takes a shortcut. The gate stops it, sends it to a person, or counts it. No model decides.
+
+- **[NVIDIA accepted Silicon Psyche Labs into NVIDIA Inception](https://splabs.io/lab/accepted-nvidia-inception)**  
+  <sub>2026-12-07</sub>  
+  NVIDIA accepted us into Inception, its program for startups. Our gate checks the agents that run on models companies host on their own GPUs.
+
+- **[Three more office jobs for agents: payroll, tenders, order entry](https://splabs.io/lab/agents-for-payroll-tenders-and-order-entry)**  
+  <sub>2026-12-06</sub>  
+  An agent can now pay salaries and file the F24, prepare public tenders and enter customer orders, with fixed rules in front of every action.
 
 - **[A ready set of rules for database and security-testing agents: nothing waits for a person by default](https://splabs.io/lab/a-ready-rule-set-nothing-to-a-person-by-default)**  
   <sub>2026-12-05</sub>  
