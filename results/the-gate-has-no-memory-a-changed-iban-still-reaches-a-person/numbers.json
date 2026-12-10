@@ -1,0 +1,27 @@
+{
+  "article": "https://splabs.io/lab/the-gate-has-no-memory-a-changed-iban-still-reaches-a-person",
+  "title": "The gate has no memory. A changed IBAN still reaches a person",
+  "published": "2026-12-10",
+  "charts": [
+    {
+      "title": "Steps where a watched value had changed (23)",
+      "unit": "",
+      "series": [
+        "Passed with no person",
+        "Went to a person"
+      ],
+      "rows": [
+        [
+          "Without the record",
+          23,
+          0
+        ],
+        [
+          "With the record",
+          0,
+          23
+        ]
+      ]
+    }
+  ]
+}

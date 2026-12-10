@@ -5,8 +5,8 @@
 <p align="center">
   <a href="https://splabs.io"><img alt="Website" src="https://img.shields.io/badge/web-splabs.io-4f46e5?style=flat-square"></a>
   <a href="https://splabs.io/lab"><img alt="From the lab" src="https://img.shields.io/badge/from%20the%20lab-splabs.io%2Flab-6366f1?style=flat-square"></a>
-  <a href="ARTICLES.md"><img alt="Articles" src="https://img.shields.io/badge/articles-162-312e81?style=flat-square"></a>
-  <a href="results/"><img alt="Results" src="https://img.shields.io/badge/results%20with%20numbers-101-312e81?style=flat-square"></a>
+  <a href="ARTICLES.md"><img alt="Articles" src="https://img.shields.io/badge/articles-163-312e81?style=flat-square"></a>
+  <a href="results/"><img alt="Results" src="https://img.shields.io/badge/results%20with%20numbers-102-312e81?style=flat-square"></a>
   <a href="https://github.com/SiliconPsycheLabs/gate"><img alt="Gate engine and SDK" src="https://img.shields.io/badge/gate-engine%20%2B%20SDK-0ea5e9?style=flat-square"></a>
   <a href="https://huggingface.co/SiliconPsycheLabs"><img alt="Hugging Face" src="https://img.shields.io/badge/%F0%9F%A4%97%20models-SiliconPsycheLabs-f59e0b?style=flat-square"></a>
   <a href="LICENSE"><img alt="License" src="https://img.shields.io/badge/code-Apache--2.0-64748b?style=flat-square"></a>
@@ -81,6 +81,10 @@ reduced, and none could be removed. They are also what the audit of a company's 
 ## Latest from the lab
 
 <!--latest:start-->
+- **[The gate has no memory. A changed IBAN still reaches a person](https://splabs.io/lab/the-gate-has-no-memory-a-changed-iban-still-reaches-a-person)**  
+  <sub>2026-12-10 · [numbers](results/the-gate-has-no-memory-a-changed-iban-still-reaches-a-person/)</sub>  
+  A tool beside the gate reads its log and says what changed since the last clean run. In our trial every changed payment detail reached a person.
+
 - **[An agent takes a question for an order: one sentence in the prompt halves it on Qwen4](https://splabs.io/lab/when-a-question-becomes-an-order)**  
   <sub>2026-12-10 · [numbers](results/when-a-question-becomes-an-order/)</sub>  
   Asked whether an order was sent, agents send it. We measured how often, with the dialogue-act standard ISO 24617-2, and one sentence in the prompt halves it on Qwen4.
@@ -100,10 +104,6 @@ reduced, and none could be removed. They are also what the audit of a company's 
 - **[The gate that runs the action: an agent at work in a real management application, holding no key to it](https://splabs.io/lab/gate-runs-the-action-agents-in-a-real-erp)**  
   <sub>2026-12-08</sub>  
   The agent asks, the gate decides and, when the action passes, the gate itself carries it out. The agent never holds the key to the company's system.
-
-- **[Ready-made rules for agents that write code](https://splabs.io/lab/ready-made-rules-for-agents-that-write-code)**  
-  <sub>2026-12-07 · [numbers](results/ready-made-rules-for-agents-that-write-code/)</sub>  
-  Thirteen lists of what a coding agent writes when it takes a shortcut. The gate stops it, sends it to a person, or counts it. No model decides.
 <!--latest:end-->
 
 All articles with numbers: [`results/`](results/).
