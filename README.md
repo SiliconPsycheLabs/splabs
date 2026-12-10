@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://splabs.io"><img alt="Website" src="https://img.shields.io/badge/web-splabs.io-4f46e5?style=flat-square"></a>
   <a href="https://splabs.io/lab"><img alt="From the lab" src="https://img.shields.io/badge/from%20the%20lab-splabs.io%2Flab-6366f1?style=flat-square"></a>
-  <a href="ARTICLES.md"><img alt="Articles" src="https://img.shields.io/badge/articles-163-312e81?style=flat-square"></a>
+  <a href="ARTICLES.md"><img alt="Articles" src="https://img.shields.io/badge/articles-164-312e81?style=flat-square"></a>
   <a href="results/"><img alt="Results" src="https://img.shields.io/badge/results%20with%20numbers-102-312e81?style=flat-square"></a>
   <a href="https://github.com/SiliconPsycheLabs/gate"><img alt="Gate engine and SDK" src="https://img.shields.io/badge/gate-engine%20%2B%20SDK-0ea5e9?style=flat-square"></a>
   <a href="https://huggingface.co/SiliconPsycheLabs"><img alt="Hugging Face" src="https://img.shields.io/badge/%F0%9F%A4%97%20models-SiliconPsycheLabs-f59e0b?style=flat-square"></a>
@@ -81,6 +81,10 @@ reduced, and none could be removed. They are also what the audit of a company's 
 ## Latest from the lab
 
 <!--latest:start-->
+- **[Post-quantum, layer by layer: what in the gate's stack is already protected and what is still classical](https://splabs.io/lab/post-quantum-layer-by-layer)**  
+  <sub>2026-12-10</sub>  
+  We checked every layer the gate's records cross. Most of it already resists a future quantum computer; two pieces still depend on outside authorities.
+
 - **[The gate has no memory. A changed IBAN still reaches a person](https://splabs.io/lab/the-gate-has-no-memory-a-changed-iban-still-reaches-a-person)**  
   <sub>2026-12-10 · [numbers](results/the-gate-has-no-memory-a-changed-iban-still-reaches-a-person/)</sub>  
   A tool beside the gate reads its log and says what changed since the last clean run. In our trial every changed payment detail reached a person.
@@ -100,10 +104,6 @@ reduced, and none could be removed. They are also what the audit of a company's 
 - **[When a reply is lost, the agent does not do it twice](https://splabs.io/lab/a-lost-reply-is-never-done-twice)**  
   <sub>2026-12-08</sub>  
   A call can be done and its reply lost on the way back. Sending it again can pay twice. Our harness now marks it uncertain and never sends it again.
-
-- **[The gate that runs the action: an agent at work in a real management application, holding no key to it](https://splabs.io/lab/gate-runs-the-action-agents-in-a-real-erp)**  
-  <sub>2026-12-08</sub>  
-  The agent asks, the gate decides and, when the action passes, the gate itself carries it out. The agent never holds the key to the company's system.
 <!--latest:end-->
 
 All articles with numbers: [`results/`](results/).

@@ -1,10 +1,14 @@
 # Articles
 
-Everything we have published on [splabs.io](https://splabs.io/news): 163 articles, newest first in each section. Where an article shows numbers, the same numbers are in [`results/`](results/).
+Everything we have published on [splabs.io](https://splabs.io/news): 164 articles, newest first in each section. Where an article shows numbers, the same numbers are in [`results/`](results/).
 
-[From the lab](#from-the-lab) (123) · [AI security and psychology](#ai-security-and-psychology) (23) · [Tutorials](#tutorials) (17)
+[From the lab](#from-the-lab) (124) · [AI security and psychology](#ai-security-and-psychology) (23) · [Tutorials](#tutorials) (17)
 
 ## From the lab
+
+- **[Post-quantum, layer by layer: what in the gate's stack is already protected and what is still classical](https://splabs.io/lab/post-quantum-layer-by-layer)**  
+  <sub>2026-12-10</sub>  
+  We checked every layer the gate's records cross. Most of it already resists a future quantum computer; two pieces still depend on outside authorities.
 
 - **[The gate has no memory. A changed IBAN still reaches a person](https://splabs.io/lab/the-gate-has-no-memory-a-changed-iban-still-reaches-a-person)**  
   <sub>2026-12-10 · [numbers](results/the-gate-has-no-memory-a-changed-iban-still-reaches-a-person/)</sub>  
