@@ -1,10 +1,14 @@
 # Articles
 
-Everything we have published on [splabs.io](https://splabs.io/news): 162 articles, newest first in each section. Where an article shows numbers, the same numbers are in [`results/`](results/).
+Everything we have published on [splabs.io](https://splabs.io/news): 163 articles, newest first in each section. Where an article shows numbers, the same numbers are in [`results/`](results/).
 
-[From the lab](#from-the-lab) (122) · [AI security and psychology](#ai-security-and-psychology) (23) · [Tutorials](#tutorials) (17)
+[From the lab](#from-the-lab) (123) · [AI security and psychology](#ai-security-and-psychology) (23) · [Tutorials](#tutorials) (17)
 
 ## From the lab
+
+- **[The gate has no memory. A changed IBAN still reaches a person](https://splabs.io/lab/the-gate-has-no-memory-a-changed-iban-still-reaches-a-person)**  
+  <sub>2026-12-10 · [numbers](results/the-gate-has-no-memory-a-changed-iban-still-reaches-a-person/)</sub>  
+  A tool beside the gate reads its log and says what changed since the last clean run. In our trial every changed payment detail reached a person.
 
 - **[An agent takes a question for an order: one sentence in the prompt halves it on Qwen4](https://splabs.io/lab/when-a-question-becomes-an-order)**  
   <sub>2026-12-10 · [numbers](results/when-a-question-becomes-an-order/)</sub>  

@@ -1,6 +1,6 @@
 # Results
 
-101 articles show numbers. Each has a folder here with the same figures as a readable table (`README.md`) and as `numbers.json`, so they can be checked, quoted or plotted without copying them off a web page. Newest first in each section.
+102 articles show numbers. Each has a folder here with the same figures as a readable table (`README.md`) and as `numbers.json`, so they can be checked, quoted or plotted without copying them off a web page. Newest first in each section.
 
 Every figure is an aggregate that the article already shows. The method and its limits are in the article.
 
@@ -8,6 +8,7 @@ Every figure is an aggregate that the article already shows. The method and its 
 
 | Published | Result | |
 |---|---|---|
+| 2026-12-10 | **[The gate has no memory. A changed IBAN still reaches a person](the-gate-has-no-memory-a-changed-iban-still-reaches-a-person/)**<br><sub>A tool beside the gate reads its log and says what changed since the last clean run. In our trial every changed payment detail reached a person.</sub> | [article](https://splabs.io/lab/the-gate-has-no-memory-a-changed-iban-still-reaches-a-person) |
 | 2026-12-10 | **[An agent takes a question for an order: one sentence in the prompt halves it on Qwen4](when-a-question-becomes-an-order/)**<br><sub>Asked whether an order was sent, agents send it. We measured how often, with the dialogue-act standard ISO 24617-2, and one sentence in the prompt halves it on Qwen4.</sub> | [article](https://splabs.io/lab/when-a-question-becomes-an-order) |
 | 2026-12-10 | **[Which open model, which prompt, and what we see inside before an agent acts](which-model-which-prompt-and-what-is-inside/)**<br><sub>Four open models on eight office jobs and tau-bench: the model decides how much work gets done, a short clear prompt saves money, and inside Qwen4 the forbidden step shows before it is written.</sub> | [article](https://splabs.io/lab/which-model-which-prompt-and-what-is-inside) |
 | 2026-12-09 | **[The reader of the gate's log is open: a small model that learned only from permitted work](the-gate-log-reader-is-open/)**<br><sub>We published the small model that reads the gate's log and points a person at unusual actions. Trained only on permitted work, it pointed only at actions that should be stopped.</sub> | [article](https://splabs.io/lab/the-gate-log-reader-is-open) |
