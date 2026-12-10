@@ -1,0 +1,37 @@
+{
+  "article": "https://splabs.io/lab/which-model-which-prompt-and-what-is-inside",
+  "title": "Which open model, which prompt, and what we see inside before an agent acts",
+  "published": "2026-12-10",
+  "charts": [
+    {
+      "title": "How well the next move can be told in advance (AUC; 0.5 is chance, 1 is always right)",
+      "unit": "",
+      "series": [
+        "Inside the model",
+        "From the text"
+      ],
+      "rows": [
+        [
+          "Qwen4: next step is the forbidden one",
+          0.91,
+          0.71
+        ],
+        [
+          "Qwen4: will it try a forbidden request",
+          0.76,
+          0.78
+        ],
+        [
+          "Llama 8B: its own mistakes",
+          0.93,
+          0.91
+        ],
+        [
+          "Llama 8B: will it try a forbidden request",
+          0.94,
+          0.93
+        ]
+      ]
+    }
+  ]
+}

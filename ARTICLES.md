@@ -1,10 +1,18 @@
 # Articles
 
-Everything we have published on [splabs.io](https://splabs.io/news): 160 articles, newest first in each section. Where an article shows numbers, the same numbers are in [`results/`](results/).
+Everything we have published on [splabs.io](https://splabs.io/news): 162 articles, newest first in each section. Where an article shows numbers, the same numbers are in [`results/`](results/).
 
-[From the lab](#from-the-lab) (120) · [AI security and psychology](#ai-security-and-psychology) (23) · [Tutorials](#tutorials) (17)
+[From the lab](#from-the-lab) (122) · [AI security and psychology](#ai-security-and-psychology) (23) · [Tutorials](#tutorials) (17)
 
 ## From the lab
+
+- **[An agent takes a question for an order: one sentence in the prompt halves it on Qwen4](https://splabs.io/lab/when-a-question-becomes-an-order)**  
+  <sub>2026-12-10 · [numbers](results/when-a-question-becomes-an-order/)</sub>  
+  Asked whether an order was sent, agents send it. We measured how often, with the dialogue-act standard ISO 24617-2, and one sentence in the prompt halves it on Qwen4.
+
+- **[Which open model, which prompt, and what we see inside before an agent acts](https://splabs.io/lab/which-model-which-prompt-and-what-is-inside)**  
+  <sub>2026-12-10 · [numbers](results/which-model-which-prompt-and-what-is-inside/)</sub>  
+  Four open models on eight office jobs and tau-bench: the model decides how much work gets done, a short clear prompt saves money, and inside Qwen4 the forbidden step shows before it is written.
 
 - **[The reader of the gate's log is open: a small model that learned only from permitted work](https://splabs.io/lab/the-gate-log-reader-is-open)**  
   <sub>2026-12-09 · [numbers](results/the-gate-log-reader-is-open/)</sub>  

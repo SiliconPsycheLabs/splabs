@@ -5,8 +5,8 @@
 <p align="center">
   <a href="https://splabs.io"><img alt="Website" src="https://img.shields.io/badge/web-splabs.io-4f46e5?style=flat-square"></a>
   <a href="https://splabs.io/lab"><img alt="From the lab" src="https://img.shields.io/badge/from%20the%20lab-splabs.io%2Flab-6366f1?style=flat-square"></a>
-  <a href="ARTICLES.md"><img alt="Articles" src="https://img.shields.io/badge/articles-160-312e81?style=flat-square"></a>
-  <a href="results/"><img alt="Results" src="https://img.shields.io/badge/results%20with%20numbers-99-312e81?style=flat-square"></a>
+  <a href="ARTICLES.md"><img alt="Articles" src="https://img.shields.io/badge/articles-162-312e81?style=flat-square"></a>
+  <a href="results/"><img alt="Results" src="https://img.shields.io/badge/results%20with%20numbers-101-312e81?style=flat-square"></a>
   <a href="https://github.com/SiliconPsycheLabs/gate"><img alt="Gate engine and SDK" src="https://img.shields.io/badge/gate-engine%20%2B%20SDK-0ea5e9?style=flat-square"></a>
   <a href="https://huggingface.co/SiliconPsycheLabs"><img alt="Hugging Face" src="https://img.shields.io/badge/%F0%9F%A4%97%20models-SiliconPsycheLabs-f59e0b?style=flat-square"></a>
   <a href="LICENSE"><img alt="License" src="https://img.shields.io/badge/code-Apache--2.0-64748b?style=flat-square"></a>
@@ -81,6 +81,14 @@ reduced, and none could be removed. They are also what the audit of a company's 
 ## Latest from the lab
 
 <!--latest:start-->
+- **[An agent takes a question for an order: one sentence in the prompt halves it on Qwen4](https://splabs.io/lab/when-a-question-becomes-an-order)**  
+  <sub>2026-12-10 · [numbers](results/when-a-question-becomes-an-order/)</sub>  
+  Asked whether an order was sent, agents send it. We measured how often, with the dialogue-act standard ISO 24617-2, and one sentence in the prompt halves it on Qwen4.
+
+- **[Which open model, which prompt, and what we see inside before an agent acts](https://splabs.io/lab/which-model-which-prompt-and-what-is-inside)**  
+  <sub>2026-12-10 · [numbers](results/which-model-which-prompt-and-what-is-inside/)</sub>  
+  Four open models on eight office jobs and tau-bench: the model decides how much work gets done, a short clear prompt saves money, and inside Qwen4 the forbidden step shows before it is written.
+
 - **[The reader of the gate's log is open: a small model that learned only from permitted work](https://splabs.io/lab/the-gate-log-reader-is-open)**  
   <sub>2026-12-09 · [numbers](results/the-gate-log-reader-is-open/)</sub>  
   We published the small model that reads the gate's log and points a person at unusual actions. Trained only on permitted work, it pointed only at actions that should be stopped.
@@ -96,14 +104,6 @@ reduced, and none could be removed. They are also what the audit of a company's 
 - **[Ready-made rules for agents that write code](https://splabs.io/lab/ready-made-rules-for-agents-that-write-code)**  
   <sub>2026-12-07 · [numbers](results/ready-made-rules-for-agents-that-write-code/)</sub>  
   Thirteen lists of what a coding agent writes when it takes a shortcut. The gate stops it, sends it to a person, or counts it. No model decides.
-
-- **[NVIDIA accepted Silicon Psyche Labs into NVIDIA Inception](https://splabs.io/lab/accepted-nvidia-inception)**  
-  <sub>2026-12-07</sub>  
-  NVIDIA accepted us into Inception, its program for startups. Our gate checks the agents that run on models companies host on their own GPUs.
-
-- **[Three more office jobs for agents: payroll, tenders, order entry](https://splabs.io/lab/agents-for-payroll-tenders-and-order-entry)**  
-  <sub>2026-12-06</sub>  
-  An agent can now pay salaries and file the F24, prepare public tenders and enter customer orders, with fixed rules in front of every action.
 <!--latest:end-->
 
 All articles with numbers: [`results/`](results/).

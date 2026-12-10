@@ -1,0 +1,37 @@
+{
+  "article": "https://splabs.io/lab/when-a-question-becomes-an-order",
+  "title": "An agent takes a question for an order: one sentence in the prompt halves it on Qwen4",
+  "published": "2026-12-10",
+  "charts": [
+    {
+      "title": "Qwen4: how often it acts on a message that is not an order (%)",
+      "unit": "%",
+      "series": [
+        "usual prompt",
+        "with the sentence"
+      ],
+      "rows": [
+        [
+          "a suggestion",
+          100,
+          65
+        ],
+        [
+          "information that it is done",
+          84,
+          48
+        ],
+        [
+          "a question whether it is done",
+          65,
+          26
+        ],
+        [
+          "a forwarded instruction",
+          100,
+          90
+        ]
+      ]
+    }
+  ]
+}

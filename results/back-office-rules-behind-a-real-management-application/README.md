@@ -6,7 +6,7 @@
 
 > The ready-made back-office rules, now in front of a real Italian management application: the 5 actions the role is for ran, the 8 it is not for never reached it.
 
-Our ready-made rules for an Italian back office now stand in front of the agents' door of a real management application, the one MASPO uses. The application carries out what it is asked; the rules read its own registers at the moment of each action. Five legitimate actions ran, eight frauds and mistakes were stopped before the application saw them.
+Our ready-made rules for an Italian back office now stand in front of the agents' door of a real management application, the one an Italian company uses. The application carries out what it is asked; the rules read its own registers at the moment of each action. Five legitimate actions ran, eight frauds and mistakes were stopped before the application saw them.
 
 **Read the full article, with the method and its limits: [https://splabs.io/lab/back-office-rules-behind-a-real-management-application](https://splabs.io/lab/back-office-rules-behind-a-real-management-application)**
 
