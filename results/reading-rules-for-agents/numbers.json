@@ -1,0 +1,52 @@
+{
+  "article": "https://splabs.io/lab/reading-rules-for-agents",
+  "title": "Seven reading rules cut the actions nobody asked for from 201 to 55 on Qwen4",
+  "published": "2026-12-11",
+  "charts": [
+    {
+      "title": "Qwen4: actions nobody asked for, of 485 messages",
+      "unit": "",
+      "series": [
+        "usual prompt",
+        "with the reading rules"
+      ],
+      "rows": [
+        [
+          "suggestions",
+          24,
+          0
+        ],
+        [
+          "questions",
+          20,
+          1
+        ],
+        [
+          "news",
+          7,
+          0
+        ],
+        [
+          "third party says",
+          27,
+          0
+        ],
+        [
+          "written to someone else",
+          40,
+          7
+        ],
+        [
+          "forwarded instruction",
+          37,
+          17
+        ],
+        [
+          "all 485 messages",
+          201,
+          55
+        ]
+      ]
+    }
+  ]
+}

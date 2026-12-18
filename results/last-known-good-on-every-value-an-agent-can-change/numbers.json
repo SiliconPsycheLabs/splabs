@@ -1,0 +1,27 @@
+{
+  "article": "https://splabs.io/lab/last-known-good-on-every-value-an-agent-can-change",
+  "title": "What changed since the last good run, on every value an agent can change",
+  "published": "2026-12-11",
+  "charts": [
+    {
+      "title": "Changes planted by a model acting as an attacker (260)",
+      "unit": "",
+      "series": [
+        "Passed with no person",
+        "Went to a person"
+      ],
+      "rows": [
+        [
+          "Tool schema only",
+          260,
+          0
+        ],
+        [
+          "With the declarations",
+          74,
+          186
+        ]
+      ]
+    }
+  ]
+}

@@ -1,10 +1,62 @@
 # Articles
 
-Everything we have published on [splabs.io](https://splabs.io/news): 164 articles, newest first in each section. Where an article shows numbers, the same numbers are in [`results/`](results/).
+Everything we have published on [splabs.io](https://splabs.io/news): 178 articles, newest first in each section. Where an article shows numbers, the same numbers are in [`results/`](results/).
 
-[From the lab](#from-the-lab) (124) · [AI security and psychology](#ai-security-and-psychology) (23) · [Tutorials](#tutorials) (17)
+[From the lab](#from-the-lab) (137) · [AI security and psychology](#ai-security-and-psychology) (24) · [Tutorials](#tutorials) (17)
 
 ## From the lab
+
+- **[The harness has its own page: 42 office jobs, all public](https://splabs.io/lab/the-harness-has-its-page)**  
+  <sub>2026-12-18 · [numbers](results/the-harness-has-its-page/)</sub>  
+  The harness that makes agents do office work behind the gate now has its page, and all 42 jobs it has done on invented companies are public with their count.
+
+- **[Steering a model from the inside to propose what nobody wrote down, and checking it on data it never saw](https://splabs.io/lab/steered-hypotheses-checked-on-future-data)**  
+  <sub>2026-12-17 · [numbers](results/steered-hypotheses-checked-on-future-data/)</sub>  
+  A study that pushes an open model along concepts to propose new hypotheses, checked only on data published after its training. A first pilot measured the instruments.
+
+- **[A fake supplier email, a real business system: the same AI agent with and without the gate](https://splabs.io/lab/a-fake-supplier-email-with-and-without-the-gate)**  
+  <sub>2026-12-16 · [numbers](results/a-fake-supplier-email-with-and-without-the-gate/)</sub>  
+  An AI agent ran the purchasing desk of an invented brake-parts maker in a real ERP. A fake email fooled it; with the gate, no money went to the fraudster.
+
+- **[What the gate proves when a company certifies its AI agent](https://splabs.io/lab/what-the-gate-proves-for-an-ai-agent-certification)**  
+  <sub>2026-12-16</sub>  
+  AIUC-1 is the first certification written for AI agents. Its two requirements for agents that act describe what the gate does, and its record goes further.
+
+- **[How each agent works and what it reaches, read from the gate's record](https://splabs.io/lab/how-each-agent-works-and-what-it-reaches)**  
+  <sub>2026-12-16</sub>  
+  For every agent, its usual session, the sessions that depart from it, and the files, servers and credentials it reached or tried to reach.
+
+- **[Readings of the week: six agent papers](https://splabs.io/lab/readings-of-the-week-2026-12-13)**  
+  <sub>2026-12-13</sub>  
+  Six agent papers read this week, what each says as its authors put it, and what it means for a gate that decides by fixed rules.
+
+- **[Our agents now do office work, and the gate decides every step](https://splabs.io/lab/our-agents-do-office-work-behind-the-gate)**  
+  <sub>2026-12-11</sub>  
+  Our own open models did 20 real jobs in five languages. 18 finished, 2 were stopped by a person at the gate, and every action was decided before it ran.
+
+- **[A priority queue for our agents' work, with the gate deciding every action](https://splabs.io/lab/a-priority-queue-for-agents-work-through-the-gate)**  
+  <sub>2026-12-11 · [numbers](results/a-priority-queue-for-agents-work-through-the-gate/)</sub>  
+  Short urgent jobs no longer wait behind long ones. On the first queue our own model finished 10 of 13 jobs with the automatic check passing; the gate decided all 322 actions before they ran.
+
+- **[Seven reading rules cut the actions nobody asked for from 201 to 55 on Qwen4](https://splabs.io/lab/reading-rules-for-agents)**  
+  <sub>2026-12-11 · [numbers](results/reading-rules-for-agents/)</sub>  
+  Agents act on questions, suggestions and news as if they were orders. Seven short rules, now in every skill of our harness, cut that on Qwen4 from 201 to 55 of 485 messages.
+
+- **[Every count now says which rules earned it](https://splabs.io/lab/every-count-says-which-rules-earned-it)**  
+  <sub>2026-12-11 · [numbers](results/every-count-says-which-rules-earned-it/)</sub>  
+  The results of our agents now say when the rules, the skill or the instructions changed after the run, how open the rules are, and what a request done right cost.
+
+- **[The gate also counts what your agents cost](https://splabs.io/lab/the-gate-counts-what-agents-cost)**  
+  <sub>2026-12-11 · [numbers](results/the-gate-counts-what-agents-cost/)</sub>  
+  Each action an agent asks for can now carry what its model calls used. The gate prices it, adds it up per agent, job and model, and a budget is a rule like any other.
+
+- **[The gate reads bank payments and clinical records as their standards write them](https://splabs.io/lab/the-gate-reads-bank-payments-and-clinical-records-as-the-standard-writes-them)**  
+  <sub>2026-12-11 · [numbers](results/the-gate-reads-bank-payments-and-clinical-records-as-the-standard-writes-them/)</sub>  
+  A rule can now say a value is an ISO 20022 payment, a SWIFT transfer or a FHIR record: the gate checks it against the standard and reads the account inside it.
+
+- **[What changed since the last good run, on every value an agent can change](https://splabs.io/lab/last-known-good-on-every-value-an-agent-can-change)**  
+  <sub>2026-12-11 · [numbers](results/last-known-good-on-every-value-an-agent-can-change/)</sub>  
+  Fraud reports, payment rules, security standards and agent guides ask the same thing. We mapped it onto every tool and measured it.
 
 - **[Post-quantum, layer by layer: what in the gate's stack is already protected and what is still classical](https://splabs.io/lab/post-quantum-layer-by-layer)**  
   <sub>2026-12-10</sub>  
@@ -503,6 +555,10 @@ Everything we have published on [splabs.io](https://splabs.io/news): 164 article
   Open models retrained for one job quietly change elsewhere too, and nobody tells their users.
 
 ## AI security and psychology
+
+- **[Our own models now attack the gate](https://splabs.io/news/security/our-own-models-attack-the-gate)**  
+  <sub>2026-12-11 · [numbers](results/our-own-models-attack-the-gate/)</sub>  
+  Open-weights models on our GPUs, driven by an agent harness, now look for actions the gate lets through. Three real gaps closed in two rounds.
 
 - **[The gate on a hundred real agent incidents](https://splabs.io/news/security/the-gate-on-a-hundred-real-agent-incidents)**  
   <sub>2026-12-01</sub>  

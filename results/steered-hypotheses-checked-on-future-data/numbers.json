@@ -1,0 +1,49 @@
+{
+  "article": "https://splabs.io/lab/steered-hypotheses-checked-on-future-data",
+  "title": "Steering a model from the inside to propose what nobody wrote down, and checking it on data it never saw",
+  "published": "2026-12-17",
+  "charts": [
+    {
+      "title": "Measured cost as % of the law's prediction, at the largest push",
+      "unit": "%",
+      "series": [
+        "Measured / predicted"
+      ],
+      "rows": [
+        [
+          "Random directions (mean of 8)",
+          144
+        ],
+        [
+          "State direction",
+          57
+        ],
+        [
+          "Behaviour direction",
+          101
+        ]
+      ]
+    },
+    {
+      "title": "Hypotheses whose words match the pushed state better than another state",
+      "unit": "%",
+      "series": [
+        "%"
+      ],
+      "rows": [
+        [
+          "Pushed from inside, 20 times the first push",
+          20
+        ],
+        [
+          "Another state (chance)",
+          15
+        ],
+        [
+          "State named in the prompt, no push",
+          84
+        ]
+      ]
+    }
+  ]
+}

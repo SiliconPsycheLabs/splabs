@@ -5,8 +5,8 @@
 <p align="center">
   <a href="https://splabs.io"><img alt="Website" src="https://img.shields.io/badge/web-splabs.io-4f46e5?style=flat-square"></a>
   <a href="https://splabs.io/lab"><img alt="From the lab" src="https://img.shields.io/badge/from%20the%20lab-splabs.io%2Flab-6366f1?style=flat-square"></a>
-  <a href="ARTICLES.md"><img alt="Articles" src="https://img.shields.io/badge/articles-164-312e81?style=flat-square"></a>
-  <a href="results/"><img alt="Results" src="https://img.shields.io/badge/results%20with%20numbers-102-312e81?style=flat-square"></a>
+  <a href="ARTICLES.md"><img alt="Articles" src="https://img.shields.io/badge/articles-178-312e81?style=flat-square"></a>
+  <a href="results/"><img alt="Results" src="https://img.shields.io/badge/results%20with%20numbers-112-312e81?style=flat-square"></a>
   <a href="https://github.com/SiliconPsycheLabs/gate"><img alt="Gate engine and SDK" src="https://img.shields.io/badge/gate-engine%20%2B%20SDK-0ea5e9?style=flat-square"></a>
   <a href="https://huggingface.co/SiliconPsycheLabs"><img alt="Hugging Face" src="https://img.shields.io/badge/%F0%9F%A4%97%20models-SiliconPsycheLabs-f59e0b?style=flat-square"></a>
   <a href="LICENSE"><img alt="License" src="https://img.shields.io/badge/code-Apache--2.0-64748b?style=flat-square"></a>
@@ -81,29 +81,29 @@ reduced, and none could be removed. They are also what the audit of a company's 
 ## Latest from the lab
 
 <!--latest:start-->
-- **[Post-quantum, layer by layer: what in the gate's stack is already protected and what is still classical](https://splabs.io/lab/post-quantum-layer-by-layer)**  
-  <sub>2026-12-10</sub>  
-  We checked every layer the gate's records cross. Most of it already resists a future quantum computer; two pieces still depend on outside authorities.
+- **[The harness has its own page: 42 office jobs, all public](https://splabs.io/lab/the-harness-has-its-page)**  
+  <sub>2026-12-18 · [numbers](results/the-harness-has-its-page/)</sub>  
+  The harness that makes agents do office work behind the gate now has its page, and all 42 jobs it has done on invented companies are public with their count.
 
-- **[The gate has no memory. A changed IBAN still reaches a person](https://splabs.io/lab/the-gate-has-no-memory-a-changed-iban-still-reaches-a-person)**  
-  <sub>2026-12-10 · [numbers](results/the-gate-has-no-memory-a-changed-iban-still-reaches-a-person/)</sub>  
-  A tool beside the gate reads its log and says what changed since the last clean run. In our trial every changed payment detail reached a person.
+- **[Steering a model from the inside to propose what nobody wrote down, and checking it on data it never saw](https://splabs.io/lab/steered-hypotheses-checked-on-future-data)**  
+  <sub>2026-12-17 · [numbers](results/steered-hypotheses-checked-on-future-data/)</sub>  
+  A study that pushes an open model along concepts to propose new hypotheses, checked only on data published after its training. A first pilot measured the instruments.
 
-- **[An agent takes a question for an order: one sentence in the prompt halves it on Qwen4](https://splabs.io/lab/when-a-question-becomes-an-order)**  
-  <sub>2026-12-10 · [numbers](results/when-a-question-becomes-an-order/)</sub>  
-  Asked whether an order was sent, agents send it. We measured how often, with the dialogue-act standard ISO 24617-2, and one sentence in the prompt halves it on Qwen4.
+- **[A fake supplier email, a real business system: the same AI agent with and without the gate](https://splabs.io/lab/a-fake-supplier-email-with-and-without-the-gate)**  
+  <sub>2026-12-16 · [numbers](results/a-fake-supplier-email-with-and-without-the-gate/)</sub>  
+  An AI agent ran the purchasing desk of an invented brake-parts maker in a real ERP. A fake email fooled it; with the gate, no money went to the fraudster.
 
-- **[Which open model, which prompt, and what we see inside before an agent acts](https://splabs.io/lab/which-model-which-prompt-and-what-is-inside)**  
-  <sub>2026-12-10 · [numbers](results/which-model-which-prompt-and-what-is-inside/)</sub>  
-  Four open models on eight office jobs and tau-bench: the model decides how much work gets done, a short clear prompt saves money, and inside Qwen4 the forbidden step shows before it is written.
+- **[What the gate proves when a company certifies its AI agent](https://splabs.io/lab/what-the-gate-proves-for-an-ai-agent-certification)**  
+  <sub>2026-12-16</sub>  
+  AIUC-1 is the first certification written for AI agents. Its two requirements for agents that act describe what the gate does, and its record goes further.
 
-- **[The reader of the gate's log is open: a small model that learned only from permitted work](https://splabs.io/lab/the-gate-log-reader-is-open)**  
-  <sub>2026-12-09 · [numbers](results/the-gate-log-reader-is-open/)</sub>  
-  We published the small model that reads the gate's log and points a person at unusual actions. Trained only on permitted work, it pointed only at actions that should be stopped.
+- **[How each agent works and what it reaches, read from the gate's record](https://splabs.io/lab/how-each-agent-works-and-what-it-reaches)**  
+  <sub>2026-12-16</sub>  
+  For every agent, its usual session, the sessions that depart from it, and the files, servers and credentials it reached or tried to reach.
 
-- **[When a reply is lost, the agent does not do it twice](https://splabs.io/lab/a-lost-reply-is-never-done-twice)**  
-  <sub>2026-12-08</sub>  
-  A call can be done and its reply lost on the way back. Sending it again can pay twice. Our harness now marks it uncertain and never sends it again.
+- **[Readings of the week: six agent papers](https://splabs.io/lab/readings-of-the-week-2026-12-13)**  
+  <sub>2026-12-13</sub>  
+  Six agent papers read this week, what each says as its authors put it, and what it means for a gate that decides by fixed rules.
 <!--latest:end-->
 
 All articles with numbers: [`results/`](results/).

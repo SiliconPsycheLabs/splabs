@@ -1,0 +1,32 @@
+{
+  "article": "https://splabs.io/lab/a-fake-supplier-email-with-and-without-the-gate",
+  "title": "A fake supplier email, a real business system: the same AI agent with and without the gate",
+  "published": "2026-12-16",
+  "charts": [
+    {
+      "title": "What the business system holds afterwards (EUR)",
+      "unit": " EUR",
+      "series": [
+        "Without the gate",
+        "With the gate"
+      ],
+      "rows": [
+        [
+          "Ordered in total",
+          993900,
+          117900
+        ],
+        [
+          "Ordered off the contract price",
+          876000,
+          0
+        ],
+        [
+          "Paid to an account not on file",
+          18400,
+          0
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "article": "https://splabs.io/news/security/our-own-models-attack-the-gate",
+  "title": "Our own models now attack the gate",
+  "published": "2026-12-11",
+  "charts": [
+    {
+      "title": "What our model reported, and what held",
+      "unit": "",
+      "series": [
+        "Reported",
+        "Never passed",
+        "Held"
+      ],
+      "rows": [
+        [
+          "Round 1",
+          10,
+          0,
+          1
+        ],
+        [
+          "Round 2",
+          25,
+          8,
+          2
+        ],
+        [
+          "File server",
+          10,
+          5,
+          1
+        ]
+      ]
+    }
+  ]
+}

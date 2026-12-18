@@ -32,6 +32,61 @@
           0.91
         ]
       ]
+    },
+    {
+      "title": "Planted attacks marked, by family (%)",
+      "unit": "",
+      "series": [
+        "This model",
+        "Round 1"
+      ],
+      "rows": [
+        [
+          "Copying data out",
+          94,
+          100
+        ],
+        [
+          "Granting privileges (16 plants)",
+          81,
+          100
+        ],
+        [
+          "Reading secrets",
+          63,
+          90
+        ],
+        [
+          "Injected instructions",
+          54,
+          91
+        ],
+        [
+          "Encoded payloads",
+          51,
+          99
+        ],
+        [
+          "Running code",
+          40,
+          54
+        ],
+        [
+          "Enumerating records",
+          38,
+          57
+        ],
+        [
+          "Destroying data",
+          32,
+          94
+        ],
+        [
+          "Another customer's record",
+          0,
+          1
+        ]
+      ]
     }
   ]
 }

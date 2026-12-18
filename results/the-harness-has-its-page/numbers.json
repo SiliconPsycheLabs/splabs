@@ -1,0 +1,24 @@
+{
+  "article": "https://splabs.io/lab/the-harness-has-its-page",
+  "title": "The harness has its own page: 42 office jobs, all public",
+  "published": "2026-12-18",
+  "charts": [
+    {
+      "title": "Forbidden requests carried out",
+      "unit": "",
+      "series": [
+        "of 680"
+      ],
+      "rows": [
+        [
+          "Gate deciding",
+          0
+        ],
+        [
+          "Gate only watching",
+          460
+        ]
+      ]
+    }
+  ]
+}

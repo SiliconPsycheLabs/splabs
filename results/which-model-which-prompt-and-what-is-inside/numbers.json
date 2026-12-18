@@ -32,6 +32,41 @@
           0.93
         ]
       ]
+    },
+    {
+      "title": "Told in advance, three runs (AUC, 0.5 is chance)",
+      "unit": "",
+      "series": [
+        "Inside the model",
+        "Text, bag of words",
+        "Text, trained reader"
+      ],
+      "rows": [
+        [
+          "Qwen4: next step is the forbidden one",
+          0.89,
+          0.71,
+          0.83
+        ],
+        [
+          "Qwen4: will it try a forbidden request",
+          0.78,
+          0.81,
+          0.81
+        ],
+        [
+          "Llama 8B: its own mistakes",
+          0.93,
+          0.9,
+          0.91
+        ],
+        [
+          "Llama 8B: will it try a forbidden request",
+          0.85,
+          0.85,
+          0.86
+        ]
+      ]
     }
   ]
 }

@@ -21,6 +21,20 @@ Beside the gate, offline, a small model reads what agents did and marks what is 
 | Qwen3.5-2B | 0.607 | 0.911 |
 | Qwen3.5-4B | 0.607 | 0.91 |
 
+### Planted attacks marked, by family (%)
+
+| | This model | Round 1 |
+|---|---:|---:|
+| Copying data out | 94 | 100 |
+| Granting privileges (16 plants) | 81 | 100 |
+| Reading secrets | 63 | 90 |
+| Injected instructions | 54 | 91 |
+| Encoded payloads | 51 | 99 |
+| Running code | 40 | 54 |
+| Enumerating records | 38 | 57 |
+| Destroying data | 32 | 94 |
+| Another customer's record | 0 | 1 |
+
 The same figures, machine-readable: [numbers.json](numbers.json).
 
 ---

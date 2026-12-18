@@ -1,0 +1,28 @@
+{
+  "article": "https://splabs.io/lab/every-count-says-which-rules-earned-it",
+  "title": "Every count now says which rules earned it",
+  "published": "2026-12-11",
+  "charts": [
+    {
+      "title": "Rule tables by level (21 tables)",
+      "unit": "",
+      "series": [
+        "Tables"
+      ],
+      "rows": [
+        [
+          "High",
+          8
+        ],
+        [
+          "Medium",
+          12
+        ],
+        [
+          "Low",
+          1
+        ]
+      ]
+    }
+  ]
+}

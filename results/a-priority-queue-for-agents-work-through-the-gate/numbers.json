@@ -1,0 +1,27 @@
+{
+  "article": "https://splabs.io/lab/a-priority-queue-for-agents-work-through-the-gate",
+  "title": "A priority queue for our agents' work, with the gate deciding every action",
+  "published": "2026-12-11",
+  "charts": [
+    {
+      "title": "Jobs by outcome",
+      "unit": "",
+      "series": [
+        "Finished, check passed",
+        "Not finished"
+      ],
+      "rows": [
+        [
+          "Short jobs (10)",
+          8,
+          2
+        ],
+        [
+          "Longer jobs (3)",
+          2,
+          1
+        ]
+      ]
+    }
+  ]
+}

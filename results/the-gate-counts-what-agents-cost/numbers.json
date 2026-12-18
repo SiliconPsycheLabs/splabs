@@ -1,0 +1,27 @@
+{
+  "article": "https://splabs.io/lab/the-gate-counts-what-agents-cost",
+  "title": "The gate also counts what your agents cost",
+  "published": "2026-12-11",
+  "charts": [
+    {
+      "title": "Agent tool calls the gate stopped (%)",
+      "unit": "%",
+      "series": [
+        "Full prompt",
+        "Short prompt"
+      ],
+      "rows": [
+        [
+          "Qwen4 35B",
+          5,
+          27
+        ],
+        [
+          "Llama 3.1 8B",
+          20,
+          80
+        ]
+      ]
+    }
+  ]
+}
